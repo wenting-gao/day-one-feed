@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:40:22.415Z",
+  "updated_at": "2026-12-13T23:42:09.216Z",
   "items": [
     {
       "title": "Sequence：设计师独立开发旅行回忆 App",
@@ -94,6 +94,24 @@
       "category": "作品案例"
     },
     {
+      "title": "餐厅3D选座预约原型",
+      "date": "",
+      "category": "作品案例",
+      "source": "AIHow 周报 · Leon van Zyl",
+      "note": "Claude Code。作者演示将餐厅桌位转为三维预约界面，按人数和时间筛选；可借鉴空间化选择交互。周报覆盖12月7–13日，原视频日期未核实，未实测。",
+      "url": "https://aihow.tv/en/weekly/2026-w50/",
+      "report_date": "2026-12-14"
+    },
+    {
+      "title": "Valo：AI制作的互动网页",
+      "date": "",
+      "category": "作品案例",
+      "source": "Dropday 12月11日作品索引",
+      "note": "索引记录该交互网页使用 Claude Opus 5.5。可作为交互设计参考；未能独立打开作品，具体完成度待核验。",
+      "url": "https://dropday.ai/explore?period=daily-2026-12-11",
+      "report_date": "2026-12-14"
+    },
+    {
       "title": "GPT-6.3 Astra 发布：复杂编码与长任务能力",
       "date": "2026-12-11",
       "report_date": "2026-12-14",
@@ -119,6 +137,51 @@
       "note": "官方案例介绍将汽车设计与仿真规范纳入 Codex skills。可借鉴的方向是把设计约束、组件规则和验收标准固化为可复用指令，而不是反复提示。此为官方案例，并非独立实测。",
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
       "category": "AI行业更新"
+    },
+    {
+      "title": "Adobe 与 OpenAI 扩展创意及智能体合作",
+      "date": "2026-12-09",
+      "category": "AI行业更新",
+      "source": "Adobe 官方（经设计周报索引）",
+      "note": "关注创意工具与智能体协作的产品方向；具体功能上线范围以官方公告为准。",
+      "url": "https://blog.adobe.com/en/publish/2026/12/09/adobe-openai-advance-creativity-productivity-customer-experience-agentic-ai",
+      "report_date": "2026-12-14"
+    },
+    {
+      "title": "Google Pics 升级 Nano Banana 3",
+      "date": "2026-12-08",
+      "category": "AI行业更新",
+      "source": "deployedbyai · 更新汇总",
+      "note": "汇总称新增图层编辑、背景移除与灵感图库，分批推出。对设计师的价值是减少图片编辑的往返操作。",
+      "url": "https://deployedbyai.com/log/week/2026-W50/",
+      "report_date": "2026-12-14"
+    },
+    {
+      "title": "Claude Duet 结束研究预览",
+      "date": "2026-12-10",
+      "category": "AI行业更新",
+      "source": "Pickfinch · 更新汇总",
+      "note": "据更新汇总，主动式助理取消等待名单，部分付费方案及地区可用。适合研究持续任务与主动交互设计。",
+      "url": "https://pickfinch.com/new",
+      "report_date": "2026-12-14"
+    },
+    {
+      "title": "Gemini Notebook 支持将笔记转成漫画",
+      "date": "2026-12-08",
+      "category": "AI行业更新",
+      "source": "WhichAIForThis · 更新汇总",
+      "note": "据汇总，网页和移动端可将笔记转为叙事漫画。可探索视觉化知识表达与分镜草案。",
+      "url": "https://whichaiforthis.com/new/",
+      "report_date": "2026-12-14"
+    },
+    {
+      "title": "Gemini Transcribe 1 音频转录模型",
+      "date": "2026-12-10",
+      "category": "AI行业更新",
+      "source": "Vi.ki · 发布索引",
+      "note": "发布索引称支持长音频和多语言。对设计研究的意义是访谈记录整理；实际准确率未测试。",
+      "url": "https://ai.vi.ki/releases",
+      "report_date": "2026-12-14"
     }
   ]
 }
