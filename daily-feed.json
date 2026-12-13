@@ -1,1 +1,29 @@
-{"items":[]}
+{
+  "updated_at": "2026-12-13T23:11:47.745Z",
+  "items": [
+    {
+      "title": "GPT-6.3 Astra 发布：复杂编码与长任务能力",
+      "date": "2026-12-11",
+      "report_date": "2026-12-14",
+      "source": "Reuters",
+      "note": "路透报道 OpenAI 发布新版模型，支持网站和游戏开发等复杂任务。对设计师的价值：尝试将完整原型作为单一任务交付，并以交互状态、响应式布局和可访问性为验收标准。性能为厂商报告，尚未独立实测。",
+      "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/"
+    },
+    {
+      "title": "Figma：从生成速度转向可持续的 AI 设计流程",
+      "date": "2026-12-09",
+      "report_date": "2026-12-14",
+      "source": "Figma 官方",
+      "note": "Figma 团队讨论如何衡量 AI 应用价值，以及设计师如何将更多精力用于设计判断。实操：选一个现有界面，要求 AI 输出两种方案，并用现有组件和设计规范检查结果。",
+      "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/"
+    },
+    {
+      "title": "Mazda 与 OpenAI：将设计和仿真规范封装为 Codex Skills",
+      "date": "2026-12-09",
+      "report_date": "2026-12-14",
+      "source": "OpenAI 官方",
+      "note": "官方案例介绍将汽车设计与仿真规范纳入 Codex skills。可借鉴的方向是把设计约束、组件规则和验收标准固化为可复用指令，而不是反复提示。此为官方案例，并非独立实测。",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/"
+    }
+  ]
+}
