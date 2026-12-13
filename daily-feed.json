@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:38:48.093Z",
+  "updated_at": "2026-12-13T23:40:22.415Z",
   "items": [
     {
       "title": "Sequence：设计师独立开发旅行回忆 App",
@@ -8,7 +8,8 @@
       "source": "Reddit · matei1987",
       "note": "Claude Code｜iPhone 应用，作者称已开放 beta；从邮件提取旅行订单，生成地图和旅行剪贴簿。借鉴：把非结构化信息转化为时间线与地图。未独立试用。",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1ydzdlq/as_a_career_designer_i_was_finally_able_to_build/",
-      "demo_url": "https://sequence.travel/"
+      "demo_url": "https://sequence.travel/",
+      "category": "作品案例"
     },
     {
       "title": "Low-poly Helsinki：实时电车三维城市",
@@ -16,7 +17,8 @@
       "report_date": "2026-12-14",
       "source": "wyozi · Show HN（经作品周报）",
       "note": "Claude Code、Svelte、Threlte｜低多边形城市结合实时交通数据。借鉴：统一美术方向与动态数据可视化。未独立运行。",
-      "url": "https://helsinki.catjam.fi/"
+      "url": "https://helsinki.catjam.fi/",
+      "category": "作品案例"
     },
     {
       "title": "Force Chains：可交互的物理应力实验",
@@ -24,7 +26,8 @@
       "report_date": "2026-12-14",
       "source": "qtk8 · 作品周报",
       "note": "Codex、Gemini｜拖动压板观察圆盘受力的颜色变化。借鉴：让交互动作解释复杂概念。超出7天，作为补充参考；未独立运行。",
-      "url": "https://forcechains.jkool.dev/"
+      "url": "https://forcechains.jkool.dev/",
+      "category": "作品案例"
     },
     {
       "title": "Verdure：手势控制玻璃花绽放",
@@ -32,7 +35,8 @@
       "report_date": "2026-12-14",
       "source": "Ayoub Kada · 作者周报 12月11日",
       "note": "Figma、Claude、MediaPipe、WebGL｜摄像头手势驱动网页中的花朵。借鉴：将身体动作作为交互输入。作品首发日期未确认，未独立运行。",
-      "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-11"
+      "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-11",
+      "category": "作品案例"
     },
     {
       "title": "Pulse Health：液态玻璃健康界面与水体模拟",
@@ -40,7 +44,8 @@
       "report_date": "2026-12-14",
       "source": "Ayoub Kada · 作者周报 12月11日",
       "note": "Figma、Claude、SwiftUI、Metal｜用动态水体呈现健康数据。借鉴：用物理反馈表达数量。首发日期未确认，未独立运行。",
-      "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-11"
+      "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-11",
+      "category": "作品案例"
     },
     {
       "title": "Frostbyte：面向编码代理的项目看板",
@@ -48,7 +53,8 @@
       "report_date": "2026-12-14",
       "source": "Thomas · 作品周报",
       "note": "Claude、Codex、MCP｜将任务、计划、代理执行反馈整合到看板。借鉴：人机协作状态可视化。未独立试用。",
-      "url": "https://getfrostbyte.dev/"
+      "url": "https://getfrostbyte.dev/",
+      "category": "作品案例"
     },
     {
       "title": "Kile：Claude Code 制作的三维追逐游戏",
@@ -57,7 +63,8 @@
       "source": "Reddit · stichstichstich",
       "note": "TypeScript、Three.js、Claude Code｜作者展示双人操作、关卡与移动端控制。借鉴：完整游戏状态与触屏交互。原帖可读，游戏链接未能独立访问。",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1yh25q2/show_us_what_youve_created_with_claude/",
-      "demo_url": "https://claude.ai/artifact/X6N7qnnfNcjkhMY2ZE3QCU"
+      "demo_url": "https://claude.ai/artifact/X6N7qnnfNcjkhMY2ZE3QCU",
+      "category": "作品案例"
     },
     {
       "title": "OfflaneAI：船员制作的浏览器端 AI 工具集",
@@ -65,7 +72,8 @@
       "report_date": "2026-12-14",
       "source": "MykhailoSailor · 作品周报",
       "note": "作者称借助 AI 制作浏览器本地处理工具，包括图片与音频功能。借鉴：弱网环境、隐私与低门槛设计。超出7天，作为补充参考；未独立试用。",
-      "url": "https://offlaneai.com/"
+      "url": "https://offlaneai.com/",
+      "category": "作品案例"
     },
     {
       "title": "手绘草稿到三维角色选择界面",
@@ -73,7 +81,8 @@
       "report_date": "2026-12-14",
       "source": "What People Made · @kokushing",
       "note": "GPT-Images、Tripo、Blender、Claude｜汇总站记录从草稿到VRM角色和游戏HUD的演示。借鉴：多工具资产流水线。未能查看原帖，链接为汇总来源。",
-      "url": "https://www.whatpeoplemade.com/day/2026-12-07.html"
+      "url": "https://www.whatpeoplemade.com/day/2026-12-07.html",
+      "category": "作品案例"
     },
     {
       "title": "家庭录像智能归档工具 tapesplit",
@@ -81,7 +90,35 @@
       "report_date": "2026-12-14",
       "source": "Phillip Bindeman · 作品周报",
       "note": "Whisper、Apple Vision、Gemini（可选）｜从录像中提取日期、人物与语音，保留识别依据。借鉴：低置信度结果交给人确认。超出7天，作为补充参考。",
-      "url": "https://tapesplit.org/"
+      "url": "https://tapesplit.org/",
+      "category": "作品案例"
+    },
+    {
+      "title": "GPT-6.3 Astra 发布：复杂编码与长任务能力",
+      "date": "2026-12-11",
+      "report_date": "2026-12-14",
+      "source": "Reuters",
+      "note": "路透报道 OpenAI 发布新版模型，支持网站和游戏开发等复杂任务。对设计师的价值：尝试将完整原型作为单一任务交付，并以交互状态、响应式布局和可访问性为验收标准。性能为厂商报告，尚未独立实测。",
+      "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+      "category": "AI行业更新"
+    },
+    {
+      "title": "Figma：从生成速度转向可持续的 AI 设计流程",
+      "date": "2026-12-09",
+      "report_date": "2026-12-14",
+      "source": "Figma 官方",
+      "note": "Figma 团队讨论如何衡量 AI 应用价值，以及设计师如何将更多精力用于设计判断。实操：选一个现有界面，要求 AI 输出两种方案，并用现有组件和设计规范检查结果。",
+      "url": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/",
+      "category": "AI行业更新"
+    },
+    {
+      "title": "Mazda 与 OpenAI：将设计和仿真规范封装为 Codex Skills",
+      "date": "2026-12-09",
+      "report_date": "2026-12-14",
+      "source": "OpenAI 官方",
+      "note": "官方案例介绍将汽车设计与仿真规范纳入 Codex skills。可借鉴的方向是把设计约束、组件规则和验收标准固化为可复用指令，而不是反复提示。此为官方案例，并非独立实测。",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "category": "AI行业更新"
     }
   ]
 }
