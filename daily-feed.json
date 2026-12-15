@@ -1,6 +1,168 @@
 {
-  "updated_at": "2026-12-13T23:42:09.216Z",
+  "updated_at": "2026-12-15T08:20:47+08:00",
   "items": [
+    {
+      "title": "No Slop UI：把设计审查写成 Skill",
+      "date": "2026-12-12",
+      "report_date": "2026-12-15",
+      "source": "GitHub · LeoStehlik",
+      "category": "作品案例",
+      "note": "Codex、Claude Code；开源规则与前后对比示例。将重复修改沉淀为设计约束和验收清单；仓库说明可读，未运行。",
+      "url": "https://github.com/LeoStehlik/no-slop-ui"
+    },
+    {
+      "title": "Laser Grid：光线解谜游戏",
+      "date": "2026-12-09",
+      "report_date": "2026-12-15",
+      "source": "Reddit · TommyGameDev",
+      "category": "作品案例",
+      "note": "Claude Code 编程、ChatGPT 美术、ElevenLabs 音效、Google Flow Music 配乐。作者称浏览器可玩，章节解锁；日期为分享周帖日期，首发未知。借鉴渐进式机制教学；未实玩。",
+      "url": "https://lasergrid.app"
+    },
+    {
+      "title": "Xylem：多会话编码管理器",
+      "date": "2026-12-09",
+      "report_date": "2026-12-15",
+      "source": "Reddit · t1nkl",
+      "category": "作品案例",
+      "note": "作者称主要由 Claude Code 开发，原生 macOS 标签页显示权限等待、运行及错误状态，重启恢复。通过测试和独立代理审查代码；借鉴状态可视化。分享周帖日期，首发未知，未安装。",
+      "url": "https://github.com/t1nkl/xylem"
+    },
+    {
+      "title": "Closemotion：关闭应用的创意动效",
+      "date": "2026-12-09",
+      "report_date": "2026-12-15",
+      "source": "Reddit · FlamboMe-mow",
+      "category": "作品案例",
+      "note": "作者称使用 Claude Code 实现大部分视觉效果，关闭时呈现燃烧动画。借鉴有明确触发和结束状态的动效；分享周帖日期，首发未知，未实测。",
+      "url": "https://closemotion.madebyminh.app/"
+    },
+    {
+      "title": "Hellhound：多智能体聊天室",
+      "date": "2026-12-09",
+      "report_date": "2026-12-15",
+      "source": "Reddit · Severe-Tank-5252",
+      "category": "作品案例",
+      "note": "Claude Code 参与架构与编码，作者称 1.6.0 支持语音、顺序协作、权限确认和时间线。人工测试后发布；借鉴任务权限分级。分享周帖日期，首发未知，未安装。",
+      "url": "https://hellhoundai.com/"
+    },
+    {
+      "title": "Loadpath：可解释的健身训练 App",
+      "date": "2026-12-13",
+      "report_date": "2026-12-15",
+      "source": "Reddit · 作者账号未确认",
+      "category": "作品案例",
+      "note": "Claude Code；作者称 2.9 已上线，训练规则自动调整重量并解释原因。真机训练、模拟器截图审查、批量修复、TestFlight 迭代。借鉴解释型推荐；未安装。",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yf0ytf/weekly_showcase_thread_what_are_you_building_with/"
+    },
+    {
+      "title": "Luz Leaf：素食食材替代查询",
+      "date": "2026-12-13",
+      "report_date": "2026-12-15",
+      "source": "Reddit · 作者账号未确认",
+      "category": "作品案例",
+      "note": "Claude Code、Expo；非开发者称完成食材替代库、食谱及购物清单并云端构建。借鉴聚焦单一高频任务；未安装。",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yf0ytf/weekly_showcase_thread_what_are_you_building_with/"
+    },
+    {
+      "title": "Compiled：编码年度回顾",
+      "date": "2026-12-14",
+      "report_date": "2026-12-15",
+      "source": "Show HN 经 DevTrends 索引 · 作者账号未确认",
+      "category": "作品案例",
+      "note": "Claude Code 插件；作者称本地日志生成可分享年度回顾，不需注册。借鉴数据叙事与分享卡片；未安装。",
+      "url": "https://devtrends.site/en/products/prd_d65a59bc5ea7135268c36b22/"
+    },
+    {
+      "title": "Session Observer：编码代理实时观察面板",
+      "date": "2026-12-14",
+      "report_date": "2026-12-15",
+      "source": "Reddit · 仓库账号 radekwojpl2",
+      "category": "作品案例",
+      "note": "支持 Claude Code、Codex 等；作者称本地展示调用、子代理和 token，并可切换代理窗口。开发所用模型未确认；借鉴多任务可观测性。未安装。",
+      "url": "https://github.com/radekwojpl2/session-observer"
+    },
+    {
+      "title": "128.computer：代码驱动音乐工作室",
+      "date": "2026-12-14",
+      "report_date": "2026-12-15",
+      "source": "HN Showcase · jameswlepage",
+      "category": "作品案例",
+      "note": "Strudel、GPT-6.3 Astra；索引称旋钮操作实时改写音乐 JavaScript。借鉴可视操作与代码双向映射；仅索引证据，未运行。",
+      "url": "https://128.computer/"
+    },
+    {
+      "title": "Claude 自定义手机桌面组件",
+      "date": "2026-12-14",
+      "report_date": "2026-12-15",
+      "source": "Anthropic 官方",
+      "category": "AI行业更新",
+      "note": "对话生成桌面组件，可授权连接数据。Pro、Max、Ultra 测试版，iOS 26.4+、Android 12+。设计价值：轻量高频任务入口。",
+      "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
+    },
+    {
+      "title": "Claude VS Code 终端上下文",
+      "date": "2026-12-13",
+      "report_date": "2026-12-15",
+      "source": "Anthropic 官方",
+      "category": "AI行业更新",
+      "note": "可直接询问构建失败原因，无需手动复制终端输出。具体账户范围未披露；借鉴上下文感知错误恢复。",
+      "url": "https://claude.com/changelog"
+    },
+    {
+      "title": "Claude 聊天移入项目",
+      "date": "2026-12-14",
+      "report_date": "2026-12-15",
+      "source": "Anthropic 官方",
+      "category": "AI行业更新",
+      "note": "Pro、Max、Ultra 测试版支持把自己的聊天移入私人项目。借鉴事后归档与项目知识组织。",
+      "url": "https://claude.com/changelog?feature=projects"
+    },
+    {
+      "title": "Claude Enterprise 自动模型路由",
+      "date": "2026-12-14",
+      "report_date": "2026-12-15",
+      "source": "Anthropic 官方",
+      "category": "AI行业更新",
+      "note": "符合条件的企业管理员可启用测试版自动选择模型及推理力度。借鉴复杂设置的默认策略与成本透明度。",
+      "url": "https://claude.com/changelog?feature=usage-and-billing"
+    },
+    {
+      "title": "Gemini Live 后台多任务",
+      "date": "2026-12-14",
+      "report_date": "2026-12-15",
+      "source": "Momentic 更新汇总",
+      "category": "AI行业更新",
+      "note": "据汇总，语音提出多项任务后可结束通话并继续执行；逐步开放，具体地区以官方为准。借鉴后台任务反馈。",
+      "url": "https://momenticmarketing.com/ai-updates?month=2026-12"
+    },
+    {
+      "title": "Gemini agent 持续任务会话",
+      "date": "2026-12-14",
+      "report_date": "2026-12-15",
+      "source": "AI Stack Crunch 更新汇总",
+      "category": "AI行业更新",
+      "note": "据汇总，整合 Gmail、日历与网页任务，重要动作需确认；首批美国、加拿大、澳大利亚、韩国免费开放。借鉴持续任务与授权节点。",
+      "url": "https://aistackcrunch.com/new/"
+    },
+    {
+      "title": "Google Flow 图像编辑升级",
+      "date": "2026-12-11",
+      "report_date": "2026-12-15",
+      "source": "Arrow AI 更新汇总",
+      "category": "AI行业更新",
+      "note": "据汇总，Nano Banana 3 加入 Flow，支持透明 PNG 和最高 8K 放大。实际可用范围未独立确认；借鉴透明资产生产。",
+      "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
+    },
+    {
+      "title": "Claude Enterprise Plugins API 正式可用",
+      "date": "2026-12-14",
+      "report_date": "2026-12-15",
+      "source": "Anthropic 官方",
+      "category": "AI行业更新",
+      "note": "企业管理员可通过自己的工具和发布流程管理插件。借鉴组织级能力配置与治理；非个人用户功能。",
+      "url": "https://claude.com/changelog?feature=admin-controls"
+    },
     {
       "title": "Sequence：设计师独立开发旅行回忆 App",
       "date": "2026-12-06",
