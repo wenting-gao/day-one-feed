@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-15T08:20:47+08:00",
+  "updated_at": "2026-12-17T00:36:21Z",
   "items": [
+    {
+      "title": "Polyhedra Viewer：无限镜多面体灯",
+      "date": "2026-12-16",
+      "report_date": "2026-12-17",
+      "source": "Reddit / GitHub · highsierralabs",
+      "note": "Claude；具体模型未披露。\n作者称单个HTML实现13种多面体、逐像素反射、LED样式和配色调整及内部缩放。\n工作流：短需求说明＋Go Claude Go Skill，自主会话生成（作者自述）。\n验证：公开仓库及作者提供的演示入口，未独立运行。\n借鉴：将材质参数与实时预览联动。",
+      "url": "https://github.com/highsierralabs/Polyhedra_viewer",
+      "category": "作品案例"
+    },
+    {
+      "title": "Galileo：跨AI聊天知识整理",
+      "date": "2026-12-16",
+      "report_date": "2026-12-17",
+      "source": "The Verge · Joe 与 Alexander Belfiore",
+      "note": "Claude Code、OpenAI Codex。\n公开测试版覆盖Windows、Mac、iOS、Android；导入聊天并整理成可编辑主题及知识页面。\n工作流：报道确认使用两种编码工具，详细过程未披露。\n验证：媒体报道，未独立安装；日期为报道日期。\n借鉴：从对话到结构化知识、手动导入状态及数据控制。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
+      "category": "作品案例"
+    },
+    {
+      "title": "Claude Desktop 第三方部署支持 Design 与 Slides 正式版",
+      "date": "2026-12-15",
+      "report_date": "2026-12-17",
+      "source": "Anthropic 官方",
+      "note": "第三方提供商部署的Claude Desktop中设计和幻灯片功能转正式可用。\n具体版本及组织配置以官方为准。\n借鉴：设计编辑与企业部署环境衔接。",
+      "url": "https://claude.com/changelog?feature=design",
+      "category": "AI行业更新"
+    },
+    {
+      "title": "Skydive：语音与文字控制Mac",
+      "date": "2026-12-14",
+      "report_date": "2026-12-17",
+      "source": "OpenAI 官方",
+      "note": "ChatGPT macOS桌面应用通过语音或文字控制电脑，支持执行及引导操作。\n官方标记GA，具体账户权限以实际为准。\n借鉴：跨应用操作的状态反馈、确认与中断。",
+      "url": "https://openai.com/products/release-notes/?category=codex",
+      "category": "AI行业更新"
+    },
+    {
+      "title": "Figma Agent 九项工作流更新",
+      "date": "2026-12-16",
+      "report_date": "2026-12-17",
+      "source": "OhMyI · Figma 博客索引",
+      "note": "据二手索引，新增文件级记忆、视频附件、模型选择等；原型转换、任务排队及导入Codex Skills已可用，其他功能逐步开放。\n未独立核验官方原文及账户范围。\n借鉴：将设计规则、动态参考与任务队列结合。",
+      "url": "https://ohmyi.com/items/y2a5iim14acxsxxgkdd0wzmy9",
+      "category": "AI行业更新"
+    },
+    {
+      "title": "ChatGPT Plus 逐步开放 Dot 邮件入口",
+      "date": "2026-12-15",
+      "report_date": "2026-12-17",
+      "source": "OpenAI 官方",
+      "note": "可通过邮件发送任务、转发附件或邮件线程，Dot可回复并发送进度；Plus逐步开放。\n借鉴：跨渠道任务入口与异步进度反馈。",
+      "url": "https://openai.com/products/release-notes/?category=codex",
+      "category": "AI行业更新"
+    },
     {
       "title": "No Slop UI：把设计审查写成 Skill",
       "date": "2026-12-12",
