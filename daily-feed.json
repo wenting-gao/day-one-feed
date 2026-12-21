@@ -1,6 +1,87 @@
 {
-  "updated_at": "2026-12-17T00:36:21Z",
+  "updated_at": "2026-12-21T08:24:13+08:00",
   "items": [
+    {
+      "title": "Phonesight：真机界面走查",
+      "date": "2026-12-20",
+      "source": "Reddit · 作者账号未确认",
+      "note": "Claude Code、Expo；作者称通过Wi-Fi连接iPhone，提供截图、点击及布局检查。方法：修改代码后读取真机截图再修复。验证：作者自述，未安装；首发未知。借鉴：真机验收闭环。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1yom68m/claude_project_showcase_discussion_hub_updated_on/",
+      "category": "作品案例",
+      "report_date": "2026-12-21"
+    },
+    {
+      "title": "Rift Crawler：像素地牢游戏",
+      "date": "2026-12-20",
+      "source": "Reddit · 作者账号未确认",
+      "note": "Claude Opus 5.5 High、Chunkyard MCP（作者自述）。键盘控制、攻击及升级解锁技能；程序化像素素材。验证：公开演示地址，未运行。借鉴：渐进式技能教学。",
+      "url": "https://play.chunkyard.net/rift-crawler/",
+      "category": "作品案例",
+      "report_date": "2026-12-21"
+    },
+    {
+      "title": "forge：并行编码审核面板",
+      "date": "2026-12-20",
+      "source": "Reddit / GitHub · inah11",
+      "note": "Claude Design起草终端界面，Claude Code实现并比较渲染结果；独立审查发现遗漏问题。早期v0.1.0，作者说明演示部分指标为模拟值。未安装。借鉴：区分真实与模拟状态。",
+      "url": "https://github.com/inah11/forge",
+      "category": "作品案例",
+      "report_date": "2026-12-21"
+    },
+    {
+      "title": "Notchwave：Mac刘海交互工具",
+      "date": "2026-12-17",
+      "source": "Reddit · 作者账号未确认",
+      "note": "非程序员作者称用Claude Code完成Swift、签名及网站，展示媒体播放、电量、日历及局域网照片传输。未安装；日期为分享日。借鉴：系统级轻量交互。",
+      "url": "https://notchwave.app",
+      "category": "作品案例",
+      "report_date": "2026-12-21"
+    },
+    {
+      "title": "Snowpaw：桌面天气可视化",
+      "date": "2026-12-17",
+      "source": "Reddit · 作者账号未确认",
+      "note": "Claude Code辅助Swift开发；天气映射为桌面雨雪和宠物视觉。作者称提供试用，未安装。借鉴：环境式信息反馈。日期为分享日。",
+      "url": "https://snowpaw.app",
+      "category": "作品案例",
+      "report_date": "2026-12-21"
+    },
+    {
+      "title": "GPT-Live-1.2：实时双向视频",
+      "date": "2026-12-18",
+      "source": "OpenAI 官方",
+      "note": "官方发布实时视频、听说同步能力，面向ChatGPT及API；具体账户范围未核验。借鉴：视觉指导、实时反馈和打断机制。",
+      "url": "https://openai.com/news/product-releases/?display=list",
+      "category": "AI行业更新",
+      "report_date": "2026-12-21"
+    },
+    {
+      "title": "Figma 企业托管授权",
+      "date": "2026-12-17",
+      "source": "Figma / Releasebot",
+      "note": "企业及组织计划配置SAML SSO后可统一授权，符合条件的ChatGPT Business及Enterprise测试版适用。借鉴：跨应用权限继承。第三方发布索引，未实测。",
+      "url": "https://releasebot.io/updates/figma",
+      "category": "AI行业更新",
+      "report_date": "2026-12-21"
+    },
+    {
+      "title": "Claude Sheets 可编辑表格",
+      "date": "2026-12-18",
+      "source": "General Purpose · 更新汇总",
+      "note": "据汇总向包括Free在内的方案逐步开放，支持连接应用数据刷新及最多百万已填单元格。未独立核验官方原文。借鉴：数据刷新状态与可编辑结果。",
+      "url": "https://www.generalpurpose.com/briefing/2026-12-18",
+      "category": "AI行业更新",
+      "report_date": "2026-12-21"
+    },
+    {
+      "title": "Gemini Helium 开放",
+      "date": "2026-12-18",
+      "source": "Momentic · 更新汇总",
+      "note": "据汇总向Gemini应用用户及搜索AI Mode中的Google AI Pro/Ultra用户逐步开放。具体设计能力未核验。借鉴：跨入口模型体验一致性。",
+      "url": "https://momenticmarketing.com/ai-updates?month=2026-12",
+      "category": "AI行业更新",
+      "report_date": "2026-12-21"
+    },
     {
       "title": "Polyhedra Viewer：无限镜多面体灯",
       "date": "2026-12-16",
