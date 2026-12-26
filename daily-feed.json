@@ -1,6 +1,60 @@
 {
-  "updated_at": "2026-12-21T08:24:13+08:00",
+  "updated_at": "2026-12-26T08:07:16+08:00",
   "items": [
+    {
+      "title": "Claude Code Wrapped：本地年度回顾",
+      "date": "2026-12-22",
+      "report_date": "2026-12-26",
+      "source": "Reddit / u/rams__draiger",
+      "note": "工具：Claude，版本未知\n完成度：作者称可生成分享卡片，提供CLI命令。\n方法：读取本地使用记录并汇总连续使用、工具及限额。\n验证：原帖已读，源码链接访问失败，未运行。\n借鉴：隐私优先的年度回顾。",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yqttle/made_claude_code_wrapped_using_claude/",
+      "category": "作品案例"
+    },
+    {
+      "title": "Krea GPUs：云端 Blender 渲染",
+      "date": "2026-12-24",
+      "report_date": "2026-12-26",
+      "source": "Krea 官方",
+      "note": "工具：Krea MCP、Blender、Claude或ChatGPT\n能力：云端建模、试渲染、修正和输出。\n范围：Krea账户及算力额度，按使用计费。\n验证：官方页面已读，未实际渲染。\n借鉴：将三维素材生产接入设计工作流。",
+      "url": "https://www.krea.ai/features/gpus",
+      "category": "AI行业更新"
+    },
+    {
+      "title": "Luma Build Motion Studio",
+      "date": "2026-12-24",
+      "report_date": "2026-12-26",
+      "source": "Luma AI / SIloadout",
+      "note": "工具：Luma Build\n能力：静态图像动效，第三方发布索引称支持关键帧及曲线编辑。\n范围：符合条件的付费Beta账户。\n验证：官方产品页确认入口，未实测。\n借鉴：生成与手动编辑结合。",
+      "url": "https://lumalabs.ai/build",
+      "category": "AI行业更新"
+    },
+    {
+      "title": "Meshy 3D for ChatGPT",
+      "date": "2026-12-24",
+      "report_date": "2026-12-26",
+      "source": "Meshy 官方 / SIloadout",
+      "note": "工具：Meshy 3D\n能力：文图转三维、贴图、重拓扑、绑定及动画，支持GLB等导出。\n范围：网页及桌面ChatGPT、Work、Codex，需Meshy账户和额度。\n验证：官方文档已读，未实测。\n借鉴：可编辑三维资产用于交互原型。",
+      "url": "https://docs.meshy.ai/en/webapp/plugins/chatgpt/introduction",
+      "category": "AI行业更新"
+    },
+    {
+      "title": "腾讯 Hy4.1 flash 开放权重",
+      "date": "2026-12-24",
+      "report_date": "2026-12-26",
+      "source": "Tencent / Hugging Face / SIloadout",
+      "note": "工具：Hy4.1 flash、WorkBuddy\n能力：图文输入、长上下文，厂商称前端及办公编辑能力提升。\n范围：开放权重，部署需相应算力。\n验证：模型卡入口已访问，未测试UI质量。\n借鉴：比较同一需求下的前端生成效果。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "category": "AI行业更新"
+    },
+    {
+      "title": "Mistral Vibe 编码代理框架更新",
+      "date": "2026-12-24",
+      "report_date": "2026-12-26",
+      "source": "Mistral AI / GitHub / SIloadout",
+      "note": "工具：Mistral Vibe\n能力：更新编码代理运行框架，厂商报告编码评测提升。\n范围：开源CLI，模型使用条件另计。\n验证：仓库已访问，更新日期来自发布索引，未运行。\n借鉴：模型与代理框架分开评估。",
+      "url": "https://github.com/mistralai/mistral-vibe",
+      "category": "AI行业更新"
+    },
     {
       "title": "Phonesight：真机界面走查",
       "date": "2026-12-20",
@@ -128,15 +182,6 @@
       "category": "AI行业更新"
     },
     {
-      "title": "ChatGPT Plus 逐步开放 Dot 邮件入口",
-      "date": "2026-12-15",
-      "report_date": "2026-12-17",
-      "source": "OpenAI 官方",
-      "note": "可通过邮件发送任务、转发附件或邮件线程，Dot可回复并发送进度；Plus逐步开放。\n借鉴：跨渠道任务入口与异步进度反馈。",
-      "url": "https://openai.com/products/release-notes/?category=codex",
-      "category": "AI行业更新"
-    },
-    {
       "title": "No Slop UI：把设计审查写成 Skill",
       "date": "2026-12-12",
       "report_date": "2026-12-15",
@@ -188,15 +233,6 @@
       "source": "Reddit · 作者账号未确认",
       "category": "作品案例",
       "note": "Claude Code；作者称 2.9 已上线，训练规则自动调整重量并解释原因。真机训练、模拟器截图审查、批量修复、TestFlight 迭代。借鉴解释型推荐；未安装。",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yf0ytf/weekly_showcase_thread_what_are_you_building_with/"
-    },
-    {
-      "title": "Luz Leaf：素食食材替代查询",
-      "date": "2026-12-13",
-      "report_date": "2026-12-15",
-      "source": "Reddit · 作者账号未确认",
-      "category": "作品案例",
-      "note": "Claude Code、Expo；非开发者称完成食材替代库、食谱及购物清单并云端构建。借鉴聚焦单一高频任务；未安装。",
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1yf0ytf/weekly_showcase_thread_what_are_you_building_with/"
     },
     {
@@ -263,15 +299,6 @@
       "url": "https://claude.com/changelog?feature=usage-and-billing"
     },
     {
-      "title": "Gemini Live 后台多任务",
-      "date": "2026-12-14",
-      "report_date": "2026-12-15",
-      "source": "Momentic 更新汇总",
-      "category": "AI行业更新",
-      "note": "据汇总，语音提出多项任务后可结束通话并继续执行；逐步开放，具体地区以官方为准。借鉴后台任务反馈。",
-      "url": "https://momenticmarketing.com/ai-updates?month=2026-12"
-    },
-    {
       "title": "Gemini agent 持续任务会话",
       "date": "2026-12-14",
       "report_date": "2026-12-15",
@@ -332,15 +359,6 @@
       "report_date": "2026-12-14",
       "source": "Ayoub Kada · 作者周报 12月11日",
       "note": "Figma、Claude、MediaPipe、WebGL｜摄像头手势驱动网页中的花朵。借鉴：将身体动作作为交互输入。作品首发日期未确认，未独立运行。",
-      "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-11",
-      "category": "作品案例"
-    },
-    {
-      "title": "Pulse Health：液态玻璃健康界面与水体模拟",
-      "date": "",
-      "report_date": "2026-12-14",
-      "source": "Ayoub Kada · 作者周报 12月11日",
-      "note": "Figma、Claude、SwiftUI、Metal｜用动态水体呈现健康数据。借鉴：用物理反馈表达数量。首发日期未确认，未独立运行。",
       "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-11",
       "category": "作品案例"
     },
