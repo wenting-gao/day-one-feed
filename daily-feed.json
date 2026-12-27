@@ -1,14 +1,122 @@
 {
-  "updated_at": "2026-12-26T08:07:16+08:00",
+  "updated_at": "2026-12-27T08:07:20+08:00",
   "items": [
     {
-      "title": "Claude Code Wrapped：本地年度回顾",
-      "date": "2026-12-22",
-      "report_date": "2026-12-26",
-      "source": "Reddit / u/rams__draiger",
-      "note": "工具：Claude，版本未知\n完成度：作者称可生成分享卡片，提供CLI命令。\n方法：读取本地使用记录并汇总连续使用、工具及限额。\n验证：原帖已读，源码链接访问失败，未运行。\n借鉴：隐私优先的年度回顾。",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yqttle/made_claude_code_wrapped_using_claude/",
-      "category": "作品案例"
+      "title": "fantastic-ui：面向 Codex 与 Claude Code 的高完成度 UI Skill",
+      "date": "2026-12-26",
+      "report_date": "2026-12-27",
+      "source": "GitHub / succtorlin",
+      "category": "作品案例",
+      "note": "工具：Codex、Claude Code（仓库说明）；实际使用模型未披露。\n完成度：开源设计 Skill，含18种可运行预设画廊、截图、快速开始和提示词；不是单一成品产品。\n方法：单强调色、衬线＋等宽字体、真实运行中的 Canvas Hero、无网页字体及UI库；覆盖落地页、仪表盘、面板与子面板。\n验证：仓库说明与展示入口可查，未独立运行全部预设；页面实际运行状态未逐项验收。\n借鉴：把视觉纪律、交互要求、可访问性和性能验收门槛写进代理规则，避免模板化AI界面。",
+      "url": "https://github.com/succtorlin/fantastic-ui"
+    },
+    {
+      "title": "frontend-slides：由编码代理生成网页演示文稿",
+      "date": "2026-12-26",
+      "report_date": "2026-12-27",
+      "source": "GitHub / zarazhangrui",
+      "category": "作品案例",
+      "note": "工具：Claude Code 等支持前端 Skill 的编码代理；具体模型未披露。\n完成度：开源 HTML 演示文稿生成工具，仓库近期更新于12月26日；不是已核验的商业产品。\n方法：通过前端 Skill 指导代理生成网页幻灯片。\n验证：仓库及说明可查，未独立运行生成流程；不能据更新时间推断首次发布日期。\n借鉴：用浏览器原生排版、动效与响应式页面替代静态PPT导出，重点检查演讲视口和键盘翻页。",
+      "url": "https://github.com/zarazhangrui/frontend-slides"
+    },
+    {
+      "title": "Atelier：为 Claude Code 建立视觉设计工作室 Skill",
+      "date": "2026-12-26",
+      "report_date": "2026-12-27",
+      "source": "GitHub / LePro10",
+      "category": "作品案例",
+      "note": "工具：Claude Code；Blender也列于仓库技术标签，具体生成环节未披露。\n完成度：开源 Skill，目标覆盖落地页、产品广告和App屏幕；强调真实照片与动效。\n方法：以独立设计工作室规则引导页面和广告制作，避免常见AI模板外观。\n验证：仓库近期更新于12月26日，未独立运行；没有证据证明所有示例均可直接部署。\n借鉴：将真实摄影素材、产品本身、版式和动效作为视觉方向约束，而非单靠提示词形容词。",
+      "url": "https://github.com/LePro10/atelier"
+    },
+    {
+      "title": "Key to 2027：Three.js 可交互剖面锁具",
+      "date": "2026-12-26",
+      "report_date": "2026-12-27",
+      "source": "GitHub / axiomyra",
+      "category": "作品案例",
+      "note": "工具：Three.js、JavaScript；仓库标注 Claude Code，具体模型及参与程度未披露。\n完成度：创意编程概念项目，以可切开的3D锁体展示钥匙变化与阻挡锁芯的结构。\n方法：用程序几何而非外部3D模型文件构建可视化对象。\n验证：仓库近期更新于12月26日，未独立运行；归类为可交互概念，不是完整商业产品。\n借鉴：让用户操作参数直接改变结构状态，用视觉反馈解释抽象机制。",
+      "url": "https://github.com/axiomyra/key-to-2027"
+    },
+    {
+      "title": "Pause Cat：只在运动时可见的 Canvas 视觉实验",
+      "date": "2026-12-26",
+      "report_date": "2026-12-27",
+      "source": "GitHub / axiomyra",
+      "category": "作品案例",
+      "note": "工具：原生 JavaScript Canvas；仓库标注 Claude Code，模型及具体工作流未披露。\n完成度：单一交互概念，猫只在画面运动时可见，暂停后消失。\n方法：以运动状态作为视觉显隐条件。\n验证：源码仓库近期更新于12月26日，未独立运行；属于创意编程实验。\n借鉴：用状态变化本身形成趣味反馈，避免为动效添加无意义装饰。",
+      "url": "https://github.com/axiomyra/pause-cat"
+    },
+    {
+      "title": "Lanternreel：把产品转化为叙事型发布影片",
+      "date": "2026-12-25",
+      "report_date": "2026-12-27",
+      "source": "GitHub / persxn",
+      "category": "作品案例",
+      "note": "工具：Claude Code（作者仓库描述）；其他模型未披露。\n完成度：开源产品影片制作工具，包含故事、导演、图片、录屏及构建检查相关 Skills。\n方法：从产品叙事规划到素材制作与录屏，配合自动检查构建。\n验证：仓库于12月25日更新，源码可查看；未实际构建影片，不能将仓库更新日期视为首发日期。\n借鉴：先定义故事线和镜头节奏，再录制真实产品操作；把构建检查纳入交付门槛。",
+      "url": "https://github.com/persxn/lanternreel"
+    },
+    {
+      "title": "Trailerkit：从代码仓库生成产品发布视频",
+      "date": "2026-12-25",
+      "report_date": "2026-12-27",
+      "source": "GitHub / tayyab-ilyas",
+      "category": "作品案例",
+      "note": "工具：Claude Code、Cursor或MCP客户端；FFmpeg、Headless Chrome等（仓库描述）。\n完成度：开源工具，可把仓库转成分镜、HTML重建界面并渲染带音乐、字幕及竖版剪辑的MP4。\n方法：代理读取项目→制作故事板→HTML重建产品界面→自动渲染视频。\n验证：仓库说明及代码可查看，未本地执行；真实产品画面保真度未验证。\n借鉴：将镜头脚本、真实界面录制、字幕和多比例导出拆成可审查步骤。",
+      "url": "https://github.com/tayyab-ilyas/trailerkit"
+    },
+    {
+      "title": "ChatGPT 与 Codex 增加文本生成音效与环境声",
+      "date": "2026-12-23",
+      "report_date": "2026-12-27",
+      "source": "OpenAI 官方",
+      "category": "AI行业更新",
+      "note": "工具：ChatGPT、Codex 内置 Sound 生成能力。\n能力：从文本生成并分层音效、环境声、器乐音乐和语音，可指定声音出现时机并迭代修改；不支持上传现有音频进行编辑，也不支持克隆声音或生成完整歌曲演唱。\n范围：全球付费ChatGPT方案的网页和桌面端；ChatGPT需较高推理模式，Instant不可用；目前无API。\n验证：OpenAI帮助中心及安全说明已发布，未实测音频质量。\n借鉴：为交互原型补充状态音、环境氛围和转场声，并按时间点描述触发条件。",
+      "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+    },
+    {
+      "title": "Codex 0.180.0：MCP任务进度与自动审查",
+      "date": "2026-12-23",
+      "report_date": "2026-12-27",
+      "source": "Stack Rank HQ / OpenAI Codex 更新索引",
+      "category": "AI行业更新",
+      "note": "工具：OpenAI Codex CLI 0.180.0。\n能力：codex exec与review增加effort参数；符合条件的workspace-write会话默认启用自动审批审查；长时间运行的MCP任务显示实时进度，文件链接支持分栏打开。\n范围：Codex CLI版本更新，实际分发与配置以安装版本为准。\n验证：第三方版本索引，未在本机安装验证。\n借鉴：设计自动化任务面板时展示长任务进度、审查状态和可定位的文件上下文。",
+      "url": "https://stackrankhq.com/releases/week/2026-w52"
+    },
+    {
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 发布",
+      "date": "2026-12-21",
+      "report_date": "2026-12-27",
+      "source": "Anthropic 官方",
+      "category": "AI行业更新",
+      "note": "工具：Claude Opus 5.6、Sonnet 5.6。\n能力：官方强调编码、分析、视觉理解与空间推理提升；Opus更适合复杂前端、图表、3D模型及视觉工作，Sonnet成为Claude免费方案默认模型。\n范围：Claude产品及API逐步提供；具体计划、地区与安全限制以官方说明为准。Opus价格保持与前代相同，Sonnet亦维持原价。\n验证：官方发布公告，性能描述为厂商信息，未独立基准测试。\n借鉴：用同一套复杂界面、密集图表及3D任务对比模型，验收视觉理解和修正能力，而非只看代码生成速度。",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "title": "Figma Specs：嵌入视频、可编辑代码层与PDF导出",
+      "date": "2026-12-17",
+      "report_date": "2026-12-27",
+      "source": "Formatry / Figma 更新索引",
+      "category": "AI行业更新",
+      "note": "工具：Figma Specs（Beta）。\n能力：更新索引列出交互演示视频、可拖拽且可打开编辑的代码层、@提及、文本高亮、嵌入Figma链接、Cmd+F搜索及PDF导出。\n范围：Beta；具体席位和账户权限未在本次来源中确认。\n验证：第三方更新索引，Figma官方原始公告链接未能取得，故不视为已核验官方可用范围。\n借鉴：把设计说明、可运行代码片段、演示视频与交付文档集中管理，减少设计到开发的信息断层。",
+      "url": "https://formatry.cc/news"
+    },
+    {
+      "title": "Claude Design 与 Slides 在第三方 Claude Desktop 正式可用",
+      "date": "2026-12-15",
+      "report_date": "2026-12-27",
+      "source": "Anthropic 官方",
+      "category": "AI行业更新",
+      "note": "工具：Claude Desktop、Design、Slides。\n能力：通过第三方模型提供商运行Claude Desktop的组织用户，可使用设计与幻灯片创建能力。\n范围：12月15日转为GA；受桌面版本、第三方部署及组织配置限制，不代表所有普通账户均自动开放。\n验证：Anthropic官方Changelog。\n借鉴：企业设计工具需要同时考虑模型托管方式、权限和文件交付路径。",
+      "url": "https://claude.com/changelog?feature=design"
+    },
+    {
+      "title": "Google Flow Agent：单对话完成最长60秒多镜头视频",
+      "date": "2026-12-15",
+      "report_date": "2026-12-27",
+      "source": "Google 官方 / Anika Ahluwalia",
+      "category": "AI行业更新",
+      "note": "工具：Google Flow Agent、Lyria。\n能力：规划分镜、生成画面、旁白、配乐并编辑最长60秒多镜头视频；可针对单个镜头、标题文字或旁白时间做局部修改，并导出16:9、9:16、1:1。\n范围：早期访问面向符合条件的Google AI Ultra订阅者，桌面网页；计划于2027年逐步扩大。\n验证：Google官方公告，未实际生成视频。\n借鉴：把分镜、品牌素材锁定、旁白节奏和多比例输出纳入同一制作流程；关注局部修改是否保留其他镜头。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/"
     },
     {
       "title": "Krea GPUs：云端 Blender 渲染",
@@ -56,6 +164,15 @@
       "category": "AI行业更新"
     },
     {
+      "title": "Claude Code Wrapped：本地年度回顾",
+      "date": "2026-12-22",
+      "report_date": "2026-12-26",
+      "source": "Reddit / u/rams__draiger",
+      "note": "工具：Claude，版本未知\n完成度：作者称可生成分享卡片，提供CLI命令。\n方法：读取本地使用记录并汇总连续使用、工具及限额。\n验证：原帖已读，源码链接访问失败，未运行。\n借鉴：隐私优先的年度回顾。",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yqttle/made_claude_code_wrapped_using_claude/",
+      "category": "作品案例"
+    },
+    {
       "title": "Phonesight：真机界面走查",
       "date": "2026-12-20",
       "source": "Reddit · 作者账号未确认",
@@ -83,38 +200,11 @@
       "report_date": "2026-12-21"
     },
     {
-      "title": "Notchwave：Mac刘海交互工具",
-      "date": "2026-12-17",
-      "source": "Reddit · 作者账号未确认",
-      "note": "非程序员作者称用Claude Code完成Swift、签名及网站，展示媒体播放、电量、日历及局域网照片传输。未安装；日期为分享日。借鉴：系统级轻量交互。",
-      "url": "https://notchwave.app",
-      "category": "作品案例",
-      "report_date": "2026-12-21"
-    },
-    {
-      "title": "Snowpaw：桌面天气可视化",
-      "date": "2026-12-17",
-      "source": "Reddit · 作者账号未确认",
-      "note": "Claude Code辅助Swift开发；天气映射为桌面雨雪和宠物视觉。作者称提供试用，未安装。借鉴：环境式信息反馈。日期为分享日。",
-      "url": "https://snowpaw.app",
-      "category": "作品案例",
-      "report_date": "2026-12-21"
-    },
-    {
       "title": "GPT-Live-1.2：实时双向视频",
       "date": "2026-12-18",
       "source": "OpenAI 官方",
       "note": "官方发布实时视频、听说同步能力，面向ChatGPT及API；具体账户范围未核验。借鉴：视觉指导、实时反馈和打断机制。",
       "url": "https://openai.com/news/product-releases/?display=list",
-      "category": "AI行业更新",
-      "report_date": "2026-12-21"
-    },
-    {
-      "title": "Figma 企业托管授权",
-      "date": "2026-12-17",
-      "source": "Figma / Releasebot",
-      "note": "企业及组织计划配置SAML SSO后可统一授权，符合条件的ChatGPT Business及Enterprise测试版适用。借鉴：跨应用权限继承。第三方发布索引，未实测。",
-      "url": "https://releasebot.io/updates/figma",
       "category": "AI行业更新",
       "report_date": "2026-12-21"
     },
@@ -137,6 +227,33 @@
       "report_date": "2026-12-21"
     },
     {
+      "title": "Notchwave：Mac刘海交互工具",
+      "date": "2026-12-17",
+      "source": "Reddit · 作者账号未确认",
+      "note": "非程序员作者称用Claude Code完成Swift、签名及网站，展示媒体播放、电量、日历及局域网照片传输。未安装；日期为分享日。借鉴：系统级轻量交互。",
+      "url": "https://notchwave.app",
+      "category": "作品案例",
+      "report_date": "2026-12-21"
+    },
+    {
+      "title": "Snowpaw：桌面天气可视化",
+      "date": "2026-12-17",
+      "source": "Reddit · 作者账号未确认",
+      "note": "Claude Code辅助Swift开发；天气映射为桌面雨雪和宠物视觉。作者称提供试用，未安装。借鉴：环境式信息反馈。日期为分享日。",
+      "url": "https://snowpaw.app",
+      "category": "作品案例",
+      "report_date": "2026-12-21"
+    },
+    {
+      "title": "Figma 企业托管授权",
+      "date": "2026-12-17",
+      "source": "Figma / Releasebot",
+      "note": "企业及组织计划配置SAML SSO后可统一授权，符合条件的ChatGPT Business及Enterprise测试版适用。借鉴：跨应用权限继承。第三方发布索引，未实测。",
+      "url": "https://releasebot.io/updates/figma",
+      "category": "AI行业更新",
+      "report_date": "2026-12-21"
+    },
+    {
       "title": "Polyhedra Viewer：无限镜多面体灯",
       "date": "2026-12-16",
       "report_date": "2026-12-17",
@@ -155,12 +272,12 @@
       "category": "作品案例"
     },
     {
-      "title": "Claude Desktop 第三方部署支持 Design 与 Slides 正式版",
-      "date": "2026-12-15",
+      "title": "Figma Agent 九项工作流更新",
+      "date": "2026-12-16",
       "report_date": "2026-12-17",
-      "source": "Anthropic 官方",
-      "note": "第三方提供商部署的Claude Desktop中设计和幻灯片功能转正式可用。\n具体版本及组织配置以官方为准。\n借鉴：设计编辑与企业部署环境衔接。",
-      "url": "https://claude.com/changelog?feature=design",
+      "source": "OhMyI · Figma 博客索引",
+      "note": "据二手索引，新增文件级记忆、视频附件、模型选择等；原型转换、任务排队及导入Codex Skills已可用，其他功能逐步开放。\n未独立核验官方原文及账户范围。\n借鉴：将设计规则、动态参考与任务队列结合。",
+      "url": "https://ohmyi.com/items/y2a5iim14acxsxxgkdd0wzmy9",
       "category": "AI行业更新"
     },
     {
@@ -171,69 +288,6 @@
       "note": "ChatGPT macOS桌面应用通过语音或文字控制电脑，支持执行及引导操作。\n官方标记GA，具体账户权限以实际为准。\n借鉴：跨应用操作的状态反馈、确认与中断。",
       "url": "https://openai.com/products/release-notes/?category=codex",
       "category": "AI行业更新"
-    },
-    {
-      "title": "Figma Agent 九项工作流更新",
-      "date": "2026-12-16",
-      "report_date": "2026-12-17",
-      "source": "OhMyI · Figma 博客索引",
-      "note": "据二手索引，新增文件级记忆、视频附件、模型选择等；原型转换、任务排队及导入Codex Skills已可用，其他功能逐步开放。\n未独立核验官方原文及账户范围。\n借鉴：将设计规则、动态参考与任务队列结合。",
-      "url": "https://ohmyi.com/items/y2a5iim14acxsxxgkdd0wzmy9",
-      "category": "AI行业更新"
-    },
-    {
-      "title": "No Slop UI：把设计审查写成 Skill",
-      "date": "2026-12-12",
-      "report_date": "2026-12-15",
-      "source": "GitHub · LeoStehlik",
-      "category": "作品案例",
-      "note": "Codex、Claude Code；开源规则与前后对比示例。将重复修改沉淀为设计约束和验收清单；仓库说明可读，未运行。",
-      "url": "https://github.com/LeoStehlik/no-slop-ui"
-    },
-    {
-      "title": "Laser Grid：光线解谜游戏",
-      "date": "2026-12-09",
-      "report_date": "2026-12-15",
-      "source": "Reddit · TommyGameDev",
-      "category": "作品案例",
-      "note": "Claude Code 编程、ChatGPT 美术、ElevenLabs 音效、Google Flow Music 配乐。作者称浏览器可玩，章节解锁；日期为分享周帖日期，首发未知。借鉴渐进式机制教学；未实玩。",
-      "url": "https://lasergrid.app"
-    },
-    {
-      "title": "Xylem：多会话编码管理器",
-      "date": "2026-12-09",
-      "report_date": "2026-12-15",
-      "source": "Reddit · t1nkl",
-      "category": "作品案例",
-      "note": "作者称主要由 Claude Code 开发，原生 macOS 标签页显示权限等待、运行及错误状态，重启恢复。通过测试和独立代理审查代码；借鉴状态可视化。分享周帖日期，首发未知，未安装。",
-      "url": "https://github.com/t1nkl/xylem"
-    },
-    {
-      "title": "Closemotion：关闭应用的创意动效",
-      "date": "2026-12-09",
-      "report_date": "2026-12-15",
-      "source": "Reddit · FlamboMe-mow",
-      "category": "作品案例",
-      "note": "作者称使用 Claude Code 实现大部分视觉效果，关闭时呈现燃烧动画。借鉴有明确触发和结束状态的动效；分享周帖日期，首发未知，未实测。",
-      "url": "https://closemotion.madebyminh.app/"
-    },
-    {
-      "title": "Hellhound：多智能体聊天室",
-      "date": "2026-12-09",
-      "report_date": "2026-12-15",
-      "source": "Reddit · Severe-Tank-5252",
-      "category": "作品案例",
-      "note": "Claude Code 参与架构与编码，作者称 1.6.0 支持语音、顺序协作、权限确认和时间线。人工测试后发布；借鉴任务权限分级。分享周帖日期，首发未知，未安装。",
-      "url": "https://hellhoundai.com/"
-    },
-    {
-      "title": "Loadpath：可解释的健身训练 App",
-      "date": "2026-12-13",
-      "report_date": "2026-12-15",
-      "source": "Reddit · 作者账号未确认",
-      "category": "作品案例",
-      "note": "Claude Code；作者称 2.9 已上线，训练规则自动调整重量并解释原因。真机训练、模拟器截图审查、批量修复、TestFlight 迭代。借鉴解释型推荐；未安装。",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yf0ytf/weekly_showcase_thread_what_are_you_building_with/"
     },
     {
       "title": "Compiled：编码年度回顾",
@@ -272,15 +326,6 @@
       "url": "https://claude.com/changelog/home-screen-widgets-from-claude"
     },
     {
-      "title": "Claude VS Code 终端上下文",
-      "date": "2026-12-13",
-      "report_date": "2026-12-15",
-      "source": "Anthropic 官方",
-      "category": "AI行业更新",
-      "note": "可直接询问构建失败原因，无需手动复制终端输出。具体账户范围未披露；借鉴上下文感知错误恢复。",
-      "url": "https://claude.com/changelog"
-    },
-    {
       "title": "Claude 聊天移入项目",
       "date": "2026-12-14",
       "report_date": "2026-12-15",
@@ -308,15 +353,6 @@
       "url": "https://aistackcrunch.com/new/"
     },
     {
-      "title": "Google Flow 图像编辑升级",
-      "date": "2026-12-11",
-      "report_date": "2026-12-15",
-      "source": "Arrow AI 更新汇总",
-      "category": "AI行业更新",
-      "note": "据汇总，Nano Banana 3 加入 Flow，支持透明 PNG 和最高 8K 放大。实际可用范围未独立确认；借鉴透明资产生产。",
-      "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
-    },
-    {
       "title": "Claude Enterprise Plugins API 正式可用",
       "date": "2026-12-14",
       "report_date": "2026-12-15",
@@ -326,50 +362,103 @@
       "url": "https://claude.com/changelog?feature=admin-controls"
     },
     {
-      "title": "Sequence：设计师独立开发旅行回忆 App",
-      "date": "2026-12-06",
-      "report_date": "2026-12-14",
-      "source": "Reddit · matei1987",
-      "note": "Claude Code｜iPhone 应用，作者称已开放 beta；从邮件提取旅行订单，生成地图和旅行剪贴簿。借鉴：把非结构化信息转化为时间线与地图。未独立试用。",
-      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ydzdlq/as_a_career_designer_i_was_finally_able_to_build/",
-      "demo_url": "https://sequence.travel/",
-      "category": "作品案例"
+      "title": "Loadpath：可解释的健身训练 App",
+      "date": "2026-12-13",
+      "report_date": "2026-12-15",
+      "source": "Reddit · 作者账号未确认",
+      "category": "作品案例",
+      "note": "Claude Code；作者称 2.9 已上线，训练规则自动调整重量并解释原因。真机训练、模拟器截图审查、批量修复、TestFlight 迭代。借鉴解释型推荐；未安装。",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yf0ytf/weekly_showcase_thread_what_are_you_building_with/"
     },
     {
-      "title": "Low-poly Helsinki：实时电车三维城市",
-      "date": "2026-12-07",
-      "report_date": "2026-12-14",
-      "source": "wyozi · Show HN（经作品周报）",
-      "note": "Claude Code、Svelte、Threlte｜低多边形城市结合实时交通数据。借鉴：统一美术方向与动态数据可视化。未独立运行。",
-      "url": "https://helsinki.catjam.fi/",
-      "category": "作品案例"
+      "title": "Claude VS Code 终端上下文",
+      "date": "2026-12-13",
+      "report_date": "2026-12-15",
+      "source": "Anthropic 官方",
+      "category": "AI行业更新",
+      "note": "可直接询问构建失败原因，无需手动复制终端输出。具体账户范围未披露；借鉴上下文感知错误恢复。",
+      "url": "https://claude.com/changelog"
     },
     {
-      "title": "Force Chains：可交互的物理应力实验",
-      "date": "2026-12-04",
-      "report_date": "2026-12-14",
-      "source": "qtk8 · 作品周报",
-      "note": "Codex、Gemini｜拖动压板观察圆盘受力的颜色变化。借鉴：让交互动作解释复杂概念。超出7天，作为补充参考；未独立运行。",
-      "url": "https://forcechains.jkool.dev/",
-      "category": "作品案例"
+      "title": "No Slop UI：把设计审查写成 Skill",
+      "date": "2026-12-12",
+      "report_date": "2026-12-15",
+      "source": "GitHub · LeoStehlik",
+      "category": "作品案例",
+      "note": "Codex、Claude Code；开源规则与前后对比示例。将重复修改沉淀为设计约束和验收清单；仓库说明可读，未运行。",
+      "url": "https://github.com/LeoStehlik/no-slop-ui"
     },
     {
-      "title": "Verdure：手势控制玻璃花绽放",
-      "date": "",
-      "report_date": "2026-12-14",
-      "source": "Ayoub Kada · 作者周报 12月11日",
-      "note": "Figma、Claude、MediaPipe、WebGL｜摄像头手势驱动网页中的花朵。借鉴：将身体动作作为交互输入。作品首发日期未确认，未独立运行。",
-      "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-11",
-      "category": "作品案例"
+      "title": "Google Flow 图像编辑升级",
+      "date": "2026-12-11",
+      "report_date": "2026-12-15",
+      "source": "Arrow AI 更新汇总",
+      "category": "AI行业更新",
+      "note": "据汇总，Nano Banana 3 加入 Flow，支持透明 PNG 和最高 8K 放大。实际可用范围未独立确认；借鉴透明资产生产。",
+      "url": "https://arrow-ai.us/blog/ai-news-december-2026/"
     },
     {
-      "title": "Frostbyte：面向编码代理的项目看板",
-      "date": "2026-12-07",
+      "title": "Laser Grid：光线解谜游戏",
+      "date": "2026-12-09",
+      "report_date": "2026-12-15",
+      "source": "Reddit · TommyGameDev",
+      "category": "作品案例",
+      "note": "Claude Code 编程、ChatGPT 美术、ElevenLabs 音效、Google Flow Music 配乐。作者称浏览器可玩，章节解锁；日期为分享周帖日期，首发未知。借鉴渐进式机制教学；未实玩。",
+      "url": "https://lasergrid.app"
+    },
+    {
+      "title": "Xylem：多会话编码管理器",
+      "date": "2026-12-09",
+      "report_date": "2026-12-15",
+      "source": "Reddit · t1nkl",
+      "category": "作品案例",
+      "note": "作者称主要由 Claude Code 开发，原生 macOS 标签页显示权限等待、运行及错误状态，重启恢复。通过测试和独立代理审查代码；借鉴状态可视化。分享周帖日期，首发未知，未安装。",
+      "url": "https://github.com/t1nkl/xylem"
+    },
+    {
+      "title": "Closemotion：关闭应用的创意动效",
+      "date": "2026-12-09",
+      "report_date": "2026-12-15",
+      "source": "Reddit · FlamboMe-mow",
+      "category": "作品案例",
+      "note": "作者称使用 Claude Code 实现大部分视觉效果，关闭时呈现燃烧动画。借鉴有明确触发和结束状态的动效；分享周帖日期，首发未知，未实测。",
+      "url": "https://closemotion.madebyminh.app/"
+    },
+    {
+      "title": "Hellhound：多智能体聊天室",
+      "date": "2026-12-09",
+      "report_date": "2026-12-15",
+      "source": "Reddit · Severe-Tank-5252",
+      "category": "作品案例",
+      "note": "Claude Code 参与架构与编码，作者称 1.6.0 支持语音、顺序协作、权限确认和时间线。人工测试后发布；借鉴任务权限分级。分享周帖日期，首发未知，未安装。",
+      "url": "https://hellhoundai.com/"
+    },
+    {
+      "title": "GPT-6.3 Astra 发布：复杂编码与长任务能力",
+      "date": "2026-12-11",
       "report_date": "2026-12-14",
-      "source": "Thomas · 作品周报",
-      "note": "Claude、Codex、MCP｜将任务、计划、代理执行反馈整合到看板。借鉴：人机协作状态可视化。未独立试用。",
-      "url": "https://getfrostbyte.dev/",
-      "category": "作品案例"
+      "source": "Reuters",
+      "note": "路透报道 OpenAI 发布新版模型，支持网站和游戏开发等复杂任务。对设计师的价值：尝试将完整原型作为单一任务交付，并以交互状态、响应式布局和可访问性为验收标准。性能为厂商报告，尚未独立实测。",
+      "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+      "category": "AI行业更新"
+    },
+    {
+      "title": "Claude Duet 结束研究预览",
+      "date": "2026-12-10",
+      "category": "AI行业更新",
+      "source": "Pickfinch · 更新汇总",
+      "note": "据更新汇总，主动式助理取消等待名单，部分付费方案及地区可用。适合研究持续任务与主动交互设计。",
+      "url": "https://pickfinch.com/new",
+      "report_date": "2026-12-14"
+    },
+    {
+      "title": "Gemini Transcribe 1 音频转录模型",
+      "date": "2026-12-10",
+      "category": "AI行业更新",
+      "source": "Vi.ki · 发布索引",
+      "note": "发布索引称支持长音频和多语言。对设计研究的意义是访谈记录整理；实际准确率未测试。",
+      "url": "https://ai.vi.ki/releases",
+      "report_date": "2026-12-14"
     },
     {
       "title": "Kile：Claude Code 制作的三维追逐游戏",
@@ -380,60 +469,6 @@
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1yh25q2/show_us_what_youve_created_with_claude/",
       "demo_url": "https://claude.ai/artifact/X6N7qnnfNcjkhMY2ZE3QCU",
       "category": "作品案例"
-    },
-    {
-      "title": "OfflaneAI：船员制作的浏览器端 AI 工具集",
-      "date": "2026-12-04",
-      "report_date": "2026-12-14",
-      "source": "MykhailoSailor · 作品周报",
-      "note": "作者称借助 AI 制作浏览器本地处理工具，包括图片与音频功能。借鉴：弱网环境、隐私与低门槛设计。超出7天，作为补充参考；未独立试用。",
-      "url": "https://offlaneai.com/",
-      "category": "作品案例"
-    },
-    {
-      "title": "手绘草稿到三维角色选择界面",
-      "date": "2026-12-07",
-      "report_date": "2026-12-14",
-      "source": "What People Made · @kokushing",
-      "note": "GPT-Images、Tripo、Blender、Claude｜汇总站记录从草稿到VRM角色和游戏HUD的演示。借鉴：多工具资产流水线。未能查看原帖，链接为汇总来源。",
-      "url": "https://www.whatpeoplemade.com/day/2026-12-07.html",
-      "category": "作品案例"
-    },
-    {
-      "title": "家庭录像智能归档工具 tapesplit",
-      "date": "2026-12-04",
-      "report_date": "2026-12-14",
-      "source": "Phillip Bindeman · 作品周报",
-      "note": "Whisper、Apple Vision、Gemini（可选）｜从录像中提取日期、人物与语音，保留识别依据。借鉴：低置信度结果交给人确认。超出7天，作为补充参考。",
-      "url": "https://tapesplit.org/",
-      "category": "作品案例"
-    },
-    {
-      "title": "餐厅3D选座预约原型",
-      "date": "",
-      "category": "作品案例",
-      "source": "AIHow 周报 · Leon van Zyl",
-      "note": "Claude Code。作者演示将餐厅桌位转为三维预约界面，按人数和时间筛选；可借鉴空间化选择交互。周报覆盖12月7–13日，原视频日期未核实，未实测。",
-      "url": "https://aihow.tv/en/weekly/2026-w50/",
-      "report_date": "2026-12-14"
-    },
-    {
-      "title": "Valo：AI制作的互动网页",
-      "date": "",
-      "category": "作品案例",
-      "source": "Dropday 12月11日作品索引",
-      "note": "索引记录该交互网页使用 Claude Opus 5.5。可作为交互设计参考；未能独立打开作品，具体完成度待核验。",
-      "url": "https://dropday.ai/explore?period=daily-2026-12-11",
-      "report_date": "2026-12-14"
-    },
-    {
-      "title": "GPT-6.3 Astra 发布：复杂编码与长任务能力",
-      "date": "2026-12-11",
-      "report_date": "2026-12-14",
-      "source": "Reuters",
-      "note": "路透报道 OpenAI 发布新版模型，支持网站和游戏开发等复杂任务。对设计师的价值：尝试将完整原型作为单一任务交付，并以交互状态、响应式布局和可访问性为验收标准。性能为厂商报告，尚未独立实测。",
-      "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
-      "category": "AI行业更新"
     },
     {
       "title": "Figma：从生成速度转向可持续的 AI 设计流程",
@@ -472,15 +507,6 @@
       "report_date": "2026-12-14"
     },
     {
-      "title": "Claude Duet 结束研究预览",
-      "date": "2026-12-10",
-      "category": "AI行业更新",
-      "source": "Pickfinch · 更新汇总",
-      "note": "据更新汇总，主动式助理取消等待名单，部分付费方案及地区可用。适合研究持续任务与主动交互设计。",
-      "url": "https://pickfinch.com/new",
-      "report_date": "2026-12-14"
-    },
-    {
       "title": "Gemini Notebook 支持将笔记转成漫画",
       "date": "2026-12-08",
       "category": "AI行业更新",
@@ -490,12 +516,94 @@
       "report_date": "2026-12-14"
     },
     {
-      "title": "Gemini Transcribe 1 音频转录模型",
-      "date": "2026-12-10",
-      "category": "AI行业更新",
-      "source": "Vi.ki · 发布索引",
-      "note": "发布索引称支持长音频和多语言。对设计研究的意义是访谈记录整理；实际准确率未测试。",
-      "url": "https://ai.vi.ki/releases",
+      "title": "Low-poly Helsinki：实时电车三维城市",
+      "date": "2026-12-07",
+      "report_date": "2026-12-14",
+      "source": "wyozi · Show HN（经作品周报）",
+      "note": "Claude Code、Svelte、Threlte｜低多边形城市结合实时交通数据。借鉴：统一美术方向与动态数据可视化。未独立运行。",
+      "url": "https://helsinki.catjam.fi/",
+      "category": "作品案例"
+    },
+    {
+      "title": "Frostbyte：面向编码代理的项目看板",
+      "date": "2026-12-07",
+      "report_date": "2026-12-14",
+      "source": "Thomas · 作品周报",
+      "note": "Claude、Codex、MCP｜将任务、计划、代理执行反馈整合到看板。借鉴：人机协作状态可视化。未独立试用。",
+      "url": "https://getfrostbyte.dev/",
+      "category": "作品案例"
+    },
+    {
+      "title": "手绘草稿到三维角色选择界面",
+      "date": "2026-12-07",
+      "report_date": "2026-12-14",
+      "source": "What People Made · @kokushing",
+      "note": "GPT-Images、Tripo、Blender、Claude｜汇总站记录从草稿到VRM角色和游戏HUD的演示。借鉴：多工具资产流水线。未能查看原帖，链接为汇总来源。",
+      "url": "https://www.whatpeoplemade.com/day/2026-12-07.html",
+      "category": "作品案例"
+    },
+    {
+      "title": "Sequence：设计师独立开发旅行回忆 App",
+      "date": "2026-12-06",
+      "report_date": "2026-12-14",
+      "source": "Reddit · matei1987",
+      "note": "Claude Code｜iPhone 应用，作者称已开放 beta；从邮件提取旅行订单，生成地图和旅行剪贴簿。借鉴：把非结构化信息转化为时间线与地图。未独立试用。",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ydzdlq/as_a_career_designer_i_was_finally_able_to_build/",
+      "demo_url": "https://sequence.travel/",
+      "category": "作品案例"
+    },
+    {
+      "title": "Force Chains：可交互的物理应力实验",
+      "date": "2026-12-04",
+      "report_date": "2026-12-14",
+      "source": "qtk8 · 作品周报",
+      "note": "Codex、Gemini｜拖动压板观察圆盘受力的颜色变化。借鉴：让交互动作解释复杂概念。超出7天，作为补充参考；未独立运行。",
+      "url": "https://forcechains.jkool.dev/",
+      "category": "作品案例"
+    },
+    {
+      "title": "OfflaneAI：船员制作的浏览器端 AI 工具集",
+      "date": "2026-12-04",
+      "report_date": "2026-12-14",
+      "source": "MykhailoSailor · 作品周报",
+      "note": "作者称借助 AI 制作浏览器本地处理工具，包括图片与音频功能。借鉴：弱网环境、隐私与低门槛设计。超出7天，作为补充参考；未独立试用。",
+      "url": "https://offlaneai.com/",
+      "category": "作品案例"
+    },
+    {
+      "title": "家庭录像智能归档工具 tapesplit",
+      "date": "2026-12-04",
+      "report_date": "2026-12-14",
+      "source": "Phillip Bindeman · 作品周报",
+      "note": "Whisper、Apple Vision、Gemini（可选）｜从录像中提取日期、人物与语音，保留识别依据。借鉴：低置信度结果交给人确认。超出7天，作为补充参考。",
+      "url": "https://tapesplit.org/",
+      "category": "作品案例"
+    },
+    {
+      "title": "Verdure：手势控制玻璃花绽放",
+      "date": "",
+      "report_date": "2026-12-14",
+      "source": "Ayoub Kada · 作者周报 12月11日",
+      "note": "Figma、Claude、MediaPipe、WebGL｜摄像头手势驱动网页中的花朵。借鉴：将身体动作作为交互输入。作品首发日期未确认，未独立运行。",
+      "url": "https://www.ayoubka.com/post/best-ai-creations-this-week-2026-12-11",
+      "category": "作品案例"
+    },
+    {
+      "title": "餐厅3D选座预约原型",
+      "date": "",
+      "category": "作品案例",
+      "source": "AIHow 周报 · Leon van Zyl",
+      "note": "Claude Code。作者演示将餐厅桌位转为三维预约界面，按人数和时间筛选；可借鉴空间化选择交互。周报覆盖12月7–13日，原视频日期未核实，未实测。",
+      "url": "https://aihow.tv/en/weekly/2026-w50/",
+      "report_date": "2026-12-14"
+    },
+    {
+      "title": "Valo：AI制作的互动网页",
+      "date": "",
+      "category": "作品案例",
+      "source": "Dropday 12月11日作品索引",
+      "note": "索引记录该交互网页使用 Claude Opus 5.5。可作为交互设计参考；未能独立打开作品，具体完成度待核验。",
+      "url": "https://dropday.ai/explore?period=daily-2026-12-11",
       "report_date": "2026-12-14"
     }
   ]
