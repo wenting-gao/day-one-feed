@@ -1,6 +1,128 @@
 {
-  "updated_at": "2026-12-27T08:07:20+08:00",
+  "updated_at": "2026-12-28T08:42:26+08:00",
   "items": [
+    {
+      "title": "Overwound：发条玩具车竞速游戏",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "source": "Reddit / r/ClaudeAI（作者账号未能从摘录确认）",
+      "category": "作品案例",
+      "note": "工具：Claude App、Three.js、Blender 脚本；作者自述 Claude 编写代码并生成美术，音乐与音效在浏览器实时生成。\n完成度：可在桌面和手机浏览器运行的完整竞速游戏；含机器人对手、计时赛与幽灵车。\n方法：先定义发条玩具车的核心机制，再由作者负责导演与试玩；首版移动端手感不佳后继续迭代。\n验证：公开演示地址与作者制作说明可查；本次未亲自试玩。\n借鉴：把移动端手感作为首轮验收项，核心机制必须通过真实试玩验证，不能只凭画面判断完成度。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/",
+      "demo_url": "https://overwound.vercel.app"
+    },
+    {
+      "title": "Fresh Cut Carousel：自动整理旅行照片为社交轮播",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "source": "Reddit / r/ClaudeAI（作者账号未能从摘录确认）",
+      "category": "作品案例",
+      "note": "工具：Claude；具体模型及图像处理库未披露。\n完成度：作者描述的桌面工具，可导入照片和视频，自动选片、识别人脸并排版最多20页轮播；支持替换、锁定单页及重新洗牌。\n方法：先把常用版式沉淀为模板，再明确审美规则：相邻页避免近似照片、不裁切人脸、剔除弱图。\n验证：原帖有流程自述；未提供本次可核验的公开演示或源码，按作者自述记录。\n借鉴：把审美判断转成可执行的筛选约束，并保留人工锁定与局部替换权。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/"
+    },
+    {
+      "title": "Strangers Phone：AI辅助制作的浏览器叙事游戏",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "source": "Reddit / r/ClaudeAI（作者账号未能从摘录确认）",
+      "category": "作品案例",
+      "note": "工具：Claude（作者自述）；照片使用 Pixabay/Pexels 素材，非AI生图。\n完成度：浏览器可玩的叙事游戏，首个案件约45–55分钟。\n方法：写作、代码与游戏内屏幕由AI辅助，摄影素材来自公开图库。\n验证：帖子明确给出可运行网址；本次未完整通关。\n借鉴：长流程互动作品需要把叙事文本、游戏内屏幕和素材来源分别管理；不要把AI参与等同于全部资产均由AI生成。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/",
+      "demo_url": "https://strangers-phone.pages.dev/?case=camera-shy"
+    },
+    {
+      "title": "从真实 C 程序执行轨迹制作五分钟技术动画",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "source": "Reddit / r/ClaudeAI（作者账号未能从摘录确认）",
+      "category": "作品案例",
+      "note": "工具：Claude（作者自述）；GCC执行真实C程序；动画和音乐由代码生成，具体音乐工具未披露。\n完成度：约5分钟技术解释视频，章节可跳转；支持暂停后逐帧查看CPU执行过程。\n方法：先编译Hello World，再追踪真实指令执行，把数据转成动画叙事。\n验证：公开YouTube视频可播放；未审计程序追踪与画面逐帧对应关系。\n借鉴：技术可视化应从真实数据生成，而不是只做看似专业的装饰动画。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/",
+      "demo_url": "https://www.youtube.com/watch?v=l_VsjDCQRe0"
+    },
+    {
+      "title": "Jig Screen：Claude Code 多会话状态屏保",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "source": "Reddit / r/ClaudeAI（作者账号未能从摘录确认）",
+      "category": "作品案例",
+      "note": "工具：Claude Code、Swift Package Manager；作者称无Xcode环境。\n完成度：macOS菜单栏/屏保工具，将多个编码会话区分为等待用户、执行中和已完成。\n方法：Claude Code编写Swift与代码绘制屏保插画；作者用自然语言反馈图像识别问题，代理反复渲染并修正；测试超过200项（作者自述）。\n验证：原帖提供功能说明与制作过程；本次未安装验证。\n借鉴：多代理产品应突出“需要我处理”的阻塞态；视觉迭代可采用生成—截图—批评—再生成闭环。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/"
+    },
+    {
+      "title": "AppScout：逐个浏览并学习用户偏好的应用发现产品",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "source": "Reddit / r/ClaudeCode（作者账号未能从摘录确认）",
+      "category": "作品案例",
+      "note": "工具：Claude辅助开发（作者自述）；具体模型、框架未披露。\n完成度：公开网站；一次展示一个App或网站，用户点赞后获得个性化推荐。\n方法：作者在作品展示讨论中提供产品入口，未披露更详细工作流。\n验证：产品网址公开；本次未注册或完成推荐流程测试。\n借鉴：单卡片决策适合降低发现成本，但需要观察用户是否理解“喜欢/不喜欢”如何影响后续推荐。",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1yv3mub/whats_something_youve_built_with_claude_that/",
+      "demo_url": "https://www.appscout.co"
+    },
+    {
+      "title": "Company Agents：展示用户代理与商家代理的真实交接",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "source": "Reddit / r/sideprojects（作者账号未能从摘录确认）",
+      "category": "作品案例",
+      "note": "工具：AI编码工具（作者未逐一披露）；自托管Python，Apache-2.0。\n完成度：公开演示包含可交互示例及约50秒预约改期模拟。\n方法：用户提出改期→用户代理询问商家代理→商家系统检查可用时间→用户确认→商家系统保存并回传结果；作者重做演示以明确责任边界。\n验证：演示页面与GitHub仓库均公开；本次未连接真实商家系统，属于流程模拟而非真实交易。\n借鉴：关键UX不是两个聊天气泡，而是授权确认、业务系统实际提交和结果回执。",
+      "url": "https://www.reddit.com/r/sideprojects/comments/1yuso58/websites_are_dead_i_rebuilt_my_demo_to_show_what/",
+      "demo_url": "https://companyagents.org/#watch"
+    },
+    {
+      "title": "Better Design：带实测与视觉验收的 AI 前端设计 Skill",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "source": "GitHub / Moddingflow",
+      "category": "作品案例",
+      "note": "工具：Codex、Claude Code、Cursor及支持Agent Skills的代理。\n完成度：开源Skill，提供六个可点击页面示例、版本对照、盲测评审和基准报告；示例包含真实可交互网页。\n方法：先制定产品艺术指导与DESIGN.md，再检查布局测量、控件响应、可访问性，并针对真实界面做验证。\n验证：仓库说明、示例入口及安装方式可查；本次未自行安装或复跑基准。\n借鉴：要求AI报告实际测试过的设备尺寸、错误状态和交互，而不是只输出“已优化”。",
+      "url": "https://github.com/Moddingflow/better-design"
+    },
+    {
+      "title": "Taste Skill：用参考图与浏览器检查提升编码代理的设计判断",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "source": "GitHub / Leonxlnx",
+      "category": "作品案例",
+      "note": "工具：Claude Code、Codex、Cursor、Gemini CLI等；具体生成模型不固定。\n完成度：开源Skill集合，包含17个技能目录（仓库索引信息）；覆盖艺术指导、参考图和浏览器检查。\n方法：把真实参考图、设计方向与浏览器结果纳入代理工作流，减少默认模板式页面。\n验证：GitHub仓库及安装说明可查；未独立运行。\n借鉴：给AI提供具体参考和可观察验收条件，比堆叠“高级、现代、极简”等形容词有效。",
+      "url": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "title": "Open Design Agent Kit：跨代理生成海报、社媒图、幻灯片与落地页",
+      "date": "2026-12-27",
+      "report_date": "2026-12-28",
+      "source": "GitHub / feimacode",
+      "category": "作品案例",
+      "note": "工具：Copilot、Claude、Codex、Cursor等编码代理；设计系统库与MCP/Skills工作流。\n完成度：开源工具包，仓库说明含198套设计系统，并支持PDF、PNG、PowerPoint导出。\n方法：在用户已有的编码代理/聊天工具中调用设计系统，生成多类视觉交付物并进行规则检查。\n验证：仓库及功能描述可查；本次未安装验证导出质量和198套系统的实际覆盖。\n借鉴：把设计系统作为可选择的生成约束，输出时同时定义目标媒介和交付格式。",
+      "url": "https://github.com/feimacode/open-design-agent-kit"
+    },
+    {
+      "title": "Claude Projects：项目之间可请求信息与任务交接",
+      "date": "2026-12-22",
+      "report_date": "2026-12-28",
+      "source": "Anthropic 官方",
+      "category": "AI行业更新",
+      "note": "工具：Claude Projects。\n能力：一个项目可向用户的其他项目发送问题、决策或工作交接，回复返回发起项目；首次发送需用户选择Allow once或Always allow，也可按项目关闭。\n范围：Pro、Max、Ultra计划Beta；Claude应用内可用，功能仍可能变化。\n验证：Anthropic官方Changelog。\n借鉴：跨项目协作必须展示将要发送的内容、目标项目、一次性/持续授权与撤销入口；避免默认静默共享上下文。",
+      "url": "https://claude.com/changelog/projects-can-message-each-other"
+    },
+    {
+      "title": "Claude Artifacts：可请求摄像头与麦克风权限",
+      "date": "2026-12-22",
+      "report_date": "2026-12-28",
+      "source": "Anthropic / @ClaudeDevs 官方开发者账号",
+      "category": "AI行业更新",
+      "note": "工具：Claude Artifacts。\n能力：Artifact应用可请求摄像头和麦克风权限，从而构建响应用户动作、语音或音乐的互动体验。\n范围：网页和桌面端所有方案；企业版需选择加入（opt-in）。每个Artifact会先请求权限。\n验证：官方开发者账号公开更新；本次未自行构建媒体交互Artifact。\n借鉴：设计实时体验时，把权限前置说明、授权后状态、拒绝授权的降级路径和停止采集入口作为完整流程。",
+      "url": "https://teapawt.org/ClaudeDevs/with_replies"
+    },
+    {
+      "title": "Claude 3D Builds：从自然语言到可编辑、可打印的三维结构",
+      "date": "2026-12-21",
+      "report_date": "2026-12-28",
+      "source": "Anthropic 官方",
+      "category": "AI行业更新",
+      "note": "工具：Claude 3D Builds，结合Claude Opus 5.6/Sonnet 5.6。\n能力：可用文字、照片、草图或CAD文件起步；继续对话或手动调整模型，进行行为模拟和初步应力测试，生成零件清单与制作步骤；可导出STL/3MF用于3D打印、STEP用于CAD软件。\n范围：Pro、Max、Ultra付费方案Beta；网页、桌面、iOS及Android。\n验证：Anthropic官方发布说明；厂商明确应力测试仅为估算，承重与安全相关部件仍需实体测试。\n借鉴：设计展示可从渲染图推进到结构拆解、装配步骤与可制造文件；不要把模拟结果当工程认证。",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude"
+    },
     {
       "title": "fantastic-ui：面向 Codex 与 Claude Code 的高完成度 UI Skill",
       "date": "2026-12-26",
