@@ -1,6 +1,78 @@
 {
-  "updated_at": "2026-12-28T08:42:26+08:00",
+  "updated_at": "2026-12-29T08:35:42+08:00",
   "items": [
+    {
+      "title": "Pinym：匿名附近活动与临时组队地图",
+      "date": "2026-12-28",
+      "report_date": "2026-12-29",
+      "source": "Reddit / r/vibecoding（发帖者账号未在摘录中显示）",
+      "category": "作品案例",
+      "note": "工具：作者自述使用 Claude；服务器、网站及原生 iPhone Swift App 均由其构建，具体模型未披露。\n完成度：公开产品介绍与 coming-soon 页面；iOS正式上架状态未确认。\n方法：以匿名角色呈现附近临时活动、招募与失物信息，强调无需真实姓名或头像。\n验证：仅有作者帖子与产品入口，本次未安装或验证定位/组队链路。\n借鉴：地图型社交产品需明确隐私边界、距离粒度、活动有效期与举报机制。",
+      "url": "https://pinym.com"
+    },
+    {
+      "title": "Git City：把 GitHub 个人资料变成可飞行浏览的像素城市",
+      "date": "2026-12-28",
+      "report_date": "2026-12-29",
+      "source": "MissumAI 收录 / 创作者 Rizzon",
+      "category": "作品案例",
+      "note": "工具：Claude Code、Next.js、React、Three.js/React Three Fiber、Supabase、Stripe（项目案例资料）。\n完成度：已上线的交互式3D网站；资料称支持数百栋建筑实例化渲染，并有装饰性购买。\n方法：把GitHub资料映射为城市建筑，再通过3D场景浏览。\n验证：项目网址与第三方项目介绍可查；未独立验证登录、支付或渲染性能。\n借鉴：把抽象个人数据映射为空间隐喻；3D体验必须兼顾性能与非3D替代浏览。",
+      "url": "https://thegitcity.com/"
+    },
+    {
+      "title": "Tucket：Mac 刘海区剪贴板管理器",
+      "date": "2026-12-28",
+      "report_date": "2026-12-29",
+      "source": "MissumAI 收录 / 创作者 Arpit Chandak",
+      "category": "作品案例",
+      "note": "工具：Claude Code（设计师创作者自述）。\n完成度：已发布的Mac剪贴板工具，定位为离线、一次性付费产品。\n方法：创作者称过去只能想象产品，现在通过Claude Code将想法实现；详细提示词与迭代记录未披露。\n验证：产品官网与第三方收入/产品索引可查；未安装验证离线行为。\n借鉴：利用系统原生边缘区域承载高频轻任务，但需验证遮挡、键盘操作和系统兼容性。",
+      "url": "https://trytucket.com/"
+    },
+    {
+      "title": "CNVS：语音控制的多编码代理画布",
+      "date": "2026-12-28",
+      "report_date": "2026-12-29",
+      "source": "MissumAI 收录 / 创作者 Max Blade",
+      "category": "作品案例",
+      "note": "工具：Claude Code、Codex、Cursor；创作者以ChatGPT图像生成与Claude Code循环迭代界面（案例资料）。\n完成度：已发布Mac开发者工具，支持并排运行多个编码代理的画布式工作流。\n方法：通过语音与画布组织代理会话，并公开直播使用产品构建产品。\n验证：官网及第三方产品索引可查；本次未安装验证语音与多代理连接。\n借鉴：多代理工作台要让任务归属、运行状态、上下文和权限清晰可见。",
+      "url": "https://cnvs.dev/"
+    },
+    {
+      "title": "Codex CLI 0.180.0：长任务跟踪与执行参数控制",
+      "date": "2026-12-23",
+      "report_date": "2026-12-29",
+      "source": "OpenAI 官方 Changelog",
+      "category": "AI行业更新",
+      "note": "工具：OpenAI Codex CLI 0.180.0。\n能力：codex exec/review可设置推理力度；可控制服务层级、审批审查器、网页搜索与记忆读取；支持跟踪长时间MCP任务并显示实时进度。\n范围：Codex CLI；需安装0.180.0或更新版本，具体能力受本地配置和策略限制。\n验证：OpenAI官方更新日志。\n借鉴：代理执行界面应显示任务进度、审批策略、工具调用和可恢复会话，避免长任务黑箱。",
+      "url": "https://learn.chatgpt.com/docs/changelog?site_locale=en"
+    },
+    {
+      "title": "Adobe Firefly Model Showcase 与 Adobe Labs 实验工具",
+      "date": "2026-12-20",
+      "report_date": "2026-12-29",
+      "source": "Adobe 官方 Firefly 更新日志",
+      "category": "AI行业更新",
+      "note": "工具：Adobe Firefly。\n能力：Model Showcase可浏览、比较Firefly及合作方图像/视频模型，并用模板或自定义提示尝试；Adobe Labs提供Remix prompt、生成相机角度、混合风格、扩展视频等实验功能。\n范围：Firefly网页；Labs功能为Beta/实验性，地区及账户开放情况以产品内显示为准。\n验证：Adobe官方更新日志，页面标注最后更新2026-12-20。\n借鉴：多模型工作流要并列比较同一输入的结果，并记录模型、提示词和输出差异。",
+      "url": "https://helpx.adobe.com/firefly/web/whats-new/new-features/whats-new.html"
+    },
+    {
+      "title": "Claude Sheets、Whiteboards 与 Motion 正式可用",
+      "date": "2026-12-17",
+      "report_date": "2026-12-29",
+      "source": "Anthropic 官方 Changelog",
+      "category": "AI行业更新",
+      "note": "工具：Claude Sheets、Claude Whiteboards、Claude Motion。\n能力：Sheets生成可共同编辑的追踪表/预算/财务模型；Whiteboards支持团队与Claude共享白板头脑风暴；Motion可动画化图表、文字、形状和图片并调整时间。\n范围：Sheets与Whiteboards标记GA；Motion标记Team与Enterprise GA。\n验证：Anthropic官方更新日志。\n借鉴：关注生成物从单次输出变为持续编辑的状态、协作权限、版本与时间轴控制。",
+      "url": "https://claude.com/changelog?feature=artifacts"
+    },
+    {
+      "title": "Claude Design 并入 Claude 对话与画布",
+      "date": "2026-12-14",
+      "report_date": "2026-12-29",
+      "source": "Anthropic 官方 Changelog",
+      "category": "AI行业更新",
+      "note": "工具：Claude Design。\n能力：可在Claude任意对话、Claude Code或Artifacts页面开始设计，新设计在完整画布中打开；独立站claude.ai/design于12月14日关闭。\n范围：Free、Pro、Max、Ultra、Team、Enterprise。\n验证：Anthropic官方更新日志。\n借鉴：研究聊天意图到可编辑画布的连续体验；迁移旧项目时需注意旧站聊天与评论不会自动迁移。",
+      "url": "https://claude.com/changelog/claude-design-built-into-claude"
+    },
     {
       "title": "Overwound：发条玩具车竞速游戏",
       "date": "2026-12-27",
