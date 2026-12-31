@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-30T08:52:34+08:00",
+  "updated_at": "2026-12-31T08:16:37+08:00",
   "items": [
+    {
+      "title": "Priscila Santos：带真实工具调用与事实校验的AI作品集",
+      "date": "未确认",
+      "report_date": "2026-12-31",
+      "source": "GitHub · Priscila-Santos",
+      "category": "作品案例",
+      "note": "工具：Next.js 14；AI模型与完整辅助开发工具链未完全披露。\\n完成度：公开仓库说明包含作品集、实时流式AI助手、3D Lab及动效按钮演示。\\n方法：助手调用listProjects/readProject读取作品集内容，再通过checkGrounding进行事实校验；仓库还说明限流、输入上限与超时控制。\\n验证：源码及Live URL在README中公开；本次未独立运行。发布日期未确认，不将检索日期当作首发日期。\\n借鉴：作品集AI助手应基于真实项目资料检索，并展示可验证的回答边界。",
+      "url": "https://github.com/Priscila-Santos/priscila-portfolio"
+    },
+    {
+      "title": "JVT Interactive AI Portfolio：实时语音引导的3D作品集",
+      "date": "未确认",
+      "report_date": "2026-12-31",
+      "source": "GitHub · jvelazqueztraut",
+      "category": "作品案例",
+      "note": "工具：Next.js、React Three Fiber、FastAPI、Pydantic AI、OpenRouter；模型具体名称未确认。\\n完成度：仓库描述为实时3D交互作品集，虚拟角色以语音、手势和自适应叙事介绍项目。\\n方法：前端3D体验连接后端AI代理；README披露前后端结构。\\n验证：仓库和Live URL在README中列出；本次未独立体验语音链路。发布日期未确认。\\n借鉴：沉浸式作品集需让AI角色承担明确导航和讲解任务，避免只做装饰性聊天头像。",
+      "url": "https://github.com/jvelazqueztraut/portfolio-agent"
+    },
+    {
+      "title": "FABLE·5：单次对话生成的自设计展示网站",
+      "date": "未确认",
+      "report_date": "2026-12-31",
+      "source": "GitHub · INXPRNCD",
+      "category": "作品案例",
+      "note": "工具：仓库标注Claude Fable 5；具体运行模型版本需以项目原文为准。\\n完成度：公开网站及源码；作者称研究、艺术指导、文案、设计系统和代码均在一次对话中完成，视觉由代码计算而非图片素材。\\n方法：单次对话覆盖研究、Art Direction、内容与实现；仓库提供运行说明及field notes。\\n验证：README提供Netlify Live URL和本地静态服务器命令；本次未独立运行。发布日期未确认。\\n借鉴：检查生成式网页能否通过CSS/Canvas/WebGL等可编辑结构实现视觉，而非依赖大量位图。",
+      "url": "https://github.com/INXPRNCD/this-website-designed-itself"
+    },
+    {
+      "title": "Coforge CXNova：20余个专用AI代理覆盖体验设计生命周期",
+      "date": "2026-12-30",
+      "report_date": "2026-12-31",
+      "source": "Coforge官方新闻稿（NSE披露文件）",
+      "category": "AI行业更新",
+      "note": "工具：Coforge CXNova。\\n能力：厂商宣布扩展20余个专用AI代理，覆盖研究与发现、体验设计、原型制作和验证，并整合企业知识与治理工作区。\\n范围：面向企业数字体验工作流；公告未给出个人版开放条件或公开自助试用入口。\\n验证：2026-12-30新闻稿通过印度国家证券交易所披露文件发布；属于厂商声明，未独立评估代理质量。\\n借鉴：观察研究、设计系统审查、原型和验证代理之间的交接，以及人工设计决策的控制点。",
+      "url": "https://nsearchives.nseindia.in/corporate/COFORGE_30122026114213_IntimationofPressReleasellDecember302026signed.pdf"
+    },
+    {
+      "title": "Figma Agent：通过MCP连接并编排原型交互",
+      "date": "2026-12-10",
+      "report_date": "2026-12-31",
+      "source": "Figma更新记录索引（aianddesign）",
+      "category": "AI行业更新",
+      "note": "工具：Figma Agent、Figma MCP。\\n能力：可连接原型画面、修改既有交互或创建交互组件集；外部代理可经MCP读取和编辑连接，并将交互翻译为代码。\\n范围：具体功能与权限以Figma账户和更新说明为准；索引记录日期为2026-12-10。\\n验证：本条依据Figma更新记录索引，非本次账户实测；需对照官方发布说明确认具体开放范围。\\n借鉴：设计交付不只输出静态Frame，还应把连接关系、动效时长、缓动和循环状态纳入可交付规格。",
+      "url": "https://aianddesign.com/archives/figma/?change=weave-mcp-tools"
+    },
     {
       "title": "3D Bookshelf：可抽取并阅读的67本书的互动书架",
       "date": "2026-12-29",
@@ -8,24 +53,6 @@
       "source": "X 创作者 @amananimates；WhatPeopleMade 收录",
       "category": "作品案例",
       "note": "工具：Claude；作者另行开源了生成同类3D网站的Skill。\n完成度：互动3D书架，收录67本书；项目收录页描述每本书均可抽出并阅读。\n方法：把书籍内容映射为可操作的3D空间对象；具体代码工作流未完整披露。\n验证：可查看当日作品收录页；本次未逐本验证阅读内容及移动端表现。\n借鉴：3D展示不应只做旋转模型，应让空间对象承担真实内容浏览任务。",
-      "url": "https://www.whatpeoplemade.com/day/2026-12-29.html"
-    },
-    {
-      "title": "Rapid Tide：浏览器内运行的高速艇竞速游戏",
-      "date": "2026-12-29",
-      "report_date": "2026-12-30",
-      "source": "X 创作者 @CaffinatedAK；WhatPeopleMade 收录",
-      "category": "作品案例",
-      "note": "工具：Codex、JavaScript、Three.js、WebGPU、WebGL2、Blender（项目收录资料）。\n完成度：浏览器竞速游戏；收录资料列出6艘船、4种环境、动态天气及高速驾驶。\n方法：以Three.js构建实时场景，结合WebGPU/WebGL2渲染；Blender参与资产制作。\n验证：收录页称无需下载、可在浏览器运行；本次未独立测试帧率和完整赛制。\n借鉴：高完成度游戏需同时考虑渲染兼容、天气反馈、速度感和输入响应。",
-      "url": "https://www.whatpeoplemade.com/day/2026-12-29.html"
-    },
-    {
-      "title": "Nintendo Switch飞行摇杆：从单条提示词到可制造设计",
-      "date": "2026-12-29",
-      "report_date": "2026-12-30",
-      "source": "X 创作者 @emmanuel_2m；WhatPeopleMade 收录",
-      "category": "作品案例",
-      "note": "工具：Claude 3D Builds（收录资料）。\n完成度：概念设计覆盖3D外壳、3D打印步骤、电路板、固件及毫米级尺寸说明。\n方法：从自然语言需求生成结构方案，再延伸至电子与制造说明；完整提示词和迭代记录未披露。\n验证：属于公开展示的设计案例；没有证据证明已完成实物装配或安全测试。\n借鉴：AI生成的硬件概念必须区分视觉模型、工程图纸与经过验证的可制造成品。",
       "url": "https://www.whatpeoplemade.com/day/2026-12-29.html"
     },
     {
@@ -38,30 +65,12 @@
       "url": "https://vbase.studio/"
     },
     {
-      "title": "Interstellar黑洞视觉解释系列：用生成图像呈现物理效应",
-      "date": "2026-12-29",
-      "report_date": "2026-12-30",
-      "source": "X 创作者 @bressane；WhatPeopleMade 收录",
-      "category": "作品案例",
-      "note": "工具：Midjourney 9（项目收录资料）。\n完成度：一组解释《Interstellar》黑洞视觉效果与相关物理概念的图像系列。\n方法：以连续视觉图像组织复杂科学概念；具体提示词、事实校验过程未披露。\n验证：图像系列收录于当日作品页；不是物理模拟或科学证明。\n借鉴：视觉艺术可以辅助解释科学概念，但必须把艺术化呈现与可验证科学事实分开标注。",
-      "url": "https://www.whatpeoplemade.com/day/2026-12-29.html"
-    },
-    {
       "title": "Google Pillowfort：在浏览器中制作可玩的2D/3D游戏",
       "date": "2026-12-29",
       "report_date": "2026-12-30",
       "source": "Google 官方博客",
       "category": "AI行业更新",
       "note": "工具：Google Labs Pillowfort，基于Gemini的实验性创作画布。\n能力：协助处理游戏初始化与编码，同时让创作者在浏览器中控制视觉编辑、试玩和Remix。\n可用范围：实验性产品；地区及账号开放情况以Google Labs页面为准。\n验证：Google于2026-12-29官方年度AI更新文章中公布；本次未实测产品入口。\n借鉴：观察AI生成代码与可视化编辑并存的工作流，重点评估创作者对视觉结果的控制权。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
-    },
-    {
-      "title": "Google Flow Agent：单一对话中规划并编辑60秒多镜头视频",
-      "date": "2026-12-29",
-      "report_date": "2026-12-30",
-      "source": "Google 官方博客",
-      "category": "AI行业更新",
-      "note": "工具：Google Flow Agent、Gemini、Lyria。\n能力：生成镜头清单、旁白、同步配乐和动态图形；可单独替换镜头或标题卡而不必重做整支视频。\n可用范围：桌面网页Early Access，面向符合条件的Google AI Ultra订阅用户。\n验证：Google官方博客于2026-12-29公布；本次未登录账户实测。\n借鉴：研究多镜头时间线、局部重生成、品牌参考素材约束及跨镜头一致性。",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
     },
     {
@@ -154,44 +163,6 @@
       "note": "工具：Claude App、Three.js、Blender 脚本；作者自述 Claude 编写代码并生成美术，音乐与音效在浏览器实时生成。\n完成度：可在桌面和手机浏览器运行的完整竞速游戏；含机器人对手、计时赛与幽灵车。\n方法：先定义发条玩具车的核心机制，再由作者负责导演与试玩；首版移动端手感不佳后继续迭代。\n验证：公开演示地址与作者制作说明可查；本次未亲自试玩。\n借鉴：把移动端手感作为首轮验收项，核心机制必须通过真实试玩验证，不能只凭画面判断完成度。",
       "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/",
       "demo_url": "https://overwound.vercel.app"
-    },
-    {
-      "title": "Fresh Cut Carousel：自动整理旅行照片为社交轮播",
-      "date": "2026-12-27",
-      "report_date": "2026-12-28",
-      "source": "Reddit / r/ClaudeAI（作者账号未能从摘录确认）",
-      "category": "作品案例",
-      "note": "工具：Claude；具体模型及图像处理库未披露。\n完成度：作者描述的桌面工具，可导入照片和视频，自动选片、识别人脸并排版最多20页轮播；支持替换、锁定单页及重新洗牌。\n方法：先把常用版式沉淀为模板，再明确审美规则：相邻页避免近似照片、不裁切人脸、剔除弱图。\n验证：原帖有流程自述；未提供本次可核验的公开演示或源码，按作者自述记录。\n借鉴：把审美判断转成可执行的筛选约束，并保留人工锁定与局部替换权。",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/"
-    },
-    {
-      "title": "Strangers Phone：AI辅助制作的浏览器叙事游戏",
-      "date": "2026-12-27",
-      "report_date": "2026-12-28",
-      "source": "Reddit / r/ClaudeAI（作者账号未能从摘录确认）",
-      "category": "作品案例",
-      "note": "工具：Claude（作者自述）；照片使用 Pixabay/Pexels 素材，非AI生图。\n完成度：浏览器可玩的叙事游戏，首个案件约45–55分钟。\n方法：写作、代码与游戏内屏幕由AI辅助，摄影素材来自公开图库。\n验证：帖子明确给出可运行网址；本次未完整通关。\n借鉴：长流程互动作品需要把叙事文本、游戏内屏幕和素材来源分别管理；不要把AI参与等同于全部资产均由AI生成。",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/",
-      "demo_url": "https://strangers-phone.pages.dev/?case=camera-shy"
-    },
-    {
-      "title": "从真实 C 程序执行轨迹制作五分钟技术动画",
-      "date": "2026-12-27",
-      "report_date": "2026-12-28",
-      "source": "Reddit / r/ClaudeAI（作者账号未能从摘录确认）",
-      "category": "作品案例",
-      "note": "工具：Claude（作者自述）；GCC执行真实C程序；动画和音乐由代码生成，具体音乐工具未披露。\n完成度：约5分钟技术解释视频，章节可跳转；支持暂停后逐帧查看CPU执行过程。\n方法：先编译Hello World，再追踪真实指令执行，把数据转成动画叙事。\n验证：公开YouTube视频可播放；未审计程序追踪与画面逐帧对应关系。\n借鉴：技术可视化应从真实数据生成，而不是只做看似专业的装饰动画。",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/",
-      "demo_url": "https://www.youtube.com/watch?v=l_VsjDCQRe0"
-    },
-    {
-      "title": "Jig Screen：Claude Code 多会话状态屏保",
-      "date": "2026-12-27",
-      "report_date": "2026-12-28",
-      "source": "Reddit / r/ClaudeAI（作者账号未能从摘录确认）",
-      "category": "作品案例",
-      "note": "工具：Claude Code、Swift Package Manager；作者称无Xcode环境。\n完成度：macOS菜单栏/屏保工具，将多个编码会话区分为等待用户、执行中和已完成。\n方法：Claude Code编写Swift与代码绘制屏保插画；作者用自然语言反馈图像识别问题，代理反复渲染并修正；测试超过200项（作者自述）。\n验证：原帖提供功能说明与制作过程；本次未安装验证。\n借鉴：多代理产品应突出“需要我处理”的阻塞态；视觉迭代可采用生成—截图—批评—再生成闭环。",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/"
     },
     {
       "title": "AppScout：逐个浏览并学习用户偏好的应用发现产品",
@@ -365,15 +336,6 @@
       "category": "AI行业更新",
       "note": "工具：Figma Specs（Beta）。\n能力：更新索引列出交互演示视频、可拖拽且可打开编辑的代码层、@提及、文本高亮、嵌入Figma链接、Cmd+F搜索及PDF导出。\n范围：Beta；具体席位和账户权限未在本次来源中确认。\n验证：第三方更新索引，Figma官方原始公告链接未能取得，故不视为已核验官方可用范围。\n借鉴：把设计说明、可运行代码片段、演示视频与交付文档集中管理，减少设计到开发的信息断层。",
       "url": "https://formatry.cc/news"
-    },
-    {
-      "title": "Claude Design 与 Slides 在第三方 Claude Desktop 正式可用",
-      "date": "2026-12-15",
-      "report_date": "2026-12-27",
-      "source": "Anthropic 官方",
-      "category": "AI行业更新",
-      "note": "工具：Claude Desktop、Design、Slides。\n能力：通过第三方模型提供商运行Claude Desktop的组织用户，可使用设计与幻灯片创建能力。\n范围：12月15日转为GA；受桌面版本、第三方部署及组织配置限制，不代表所有普通账户均自动开放。\n验证：Anthropic官方Changelog。\n借鉴：企业设计工具需要同时考虑模型托管方式、权限和文件交付路径。",
-      "url": "https://claude.com/changelog?feature=design"
     },
     {
       "title": "Google Flow Agent：单对话完成最长60秒多镜头视频",
