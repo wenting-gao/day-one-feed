@@ -1,6 +1,89 @@
 {
-  "updated_at": "2026-12-31T08:16:37+08:00",
+  "updated_at": "2027-01-01T08:46:35+08:00",
   "items": [
+    {
+      "title": "新年无人机贺卡生成器：单文件WebGL场景与可分享动画",
+      "date": "2026-12-31",
+      "report_date": "2027-01-01",
+      "source": "Reddit · r/ClaudeAI · 发帖账号未在摘录中显示",
+      "category": "作品案例",
+      "note": "工具：作者称使用Claude；单HTML文件约500KB，WebGL 2、GIF编码与音乐代码自实现。\n完成度：可配置地点、烟花/无人机文字与图案，可分享链接，并导出GIF、MP4、PNG或PDF；作者称链接有效24小时。\n方法：将配置内容编码在URL的#片段中，避免把卡片数据发送到服务器；emoji栅格化为无人机位置。\n验证：作者于2026-12-31在公开展示帖说明；演示链接在帖子摘录中未显示，未独立运行。\n借鉴：分享型创作工具要明确链接有效期、隐私存储方式和多格式导出边界。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/"
+    },
+    {
+      "title": "AI短片《四秒之间》：代码动画呈现AI思维空间",
+      "date": "2026-12-31",
+      "report_date": "2027-01-01",
+      "source": "Reddit · r/ClaudeAI · 发帖账号未在摘录中显示",
+      "category": "作品案例",
+      "note": "工具：Claude Code负责脚本与代码动画；旁白、音乐及部分静帧由其他AI工具生成，具体工具未披露。\n完成度：约4分钟短片；以约60万光点在脑、树和手等形态间转换构成动画。\n方法：创作者提出主题和反馈，Claude Code生成脚本及动画，创作者通过观看后提出叙事节奏和表达修改意见。\n验证：作者提供YouTube成片链接；可观看视频，不是可交互应用。\n借鉴：创意编程可将同一套粒子系统复用为多种视觉隐喻，导演反馈仍决定叙事清晰度。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/",
+      "demo_url": "https://youtu.be/pS9hsFTVKEs"
+    },
+    {
+      "title": "Portable AI-native Project Folder：跨会话保存决策与项目上下文",
+      "date": "2026-12-31",
+      "report_date": "2027-01-01",
+      "source": "Reddit · r/ClaudeAI · 发帖账号未在摘录中显示",
+      "category": "作品案例",
+      "note": "工具：作者称用于Claude项目；具体模型、实现方式和仓库未披露。\n完成度：公开展示概念与视频；目标是把决策、理由、判断、限制和项目数据一并保存，便于换会话或交接。\n方法：将项目过程中的决策记录与项目文件放在可移交的文件夹结构中。\n验证：作者在2026-12-31展示帖描述用途；未提供可核验的独立运行链接。\n借鉴：设计项目交接不应只保存最终稿，还应保存设计决策、取舍理由、待确认项与来源。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/"
+    },
+    {
+      "title": "Frui：把Claude内的小工具发布成可保存状态的分享链接",
+      "date": "2027-01-01",
+      "report_date": "2027-01-01",
+      "source": "Reddit · r/ClaudeAI · Frui创作者（公开账号未确认）",
+      "category": "作品案例",
+      "note": "工具：Frui、Claude远程MCP；也提供内置AI，具体底层模型未披露。\n完成度：产品网站公开；作者举例发布2027新年愿望花园，支持导出.ics日历文件。\n方法：把Claude中制作的追踪器、清单和规划工具发布为可分享链接，让使用者的更新能够保存；提供MCP连接方式。\n验证：作者于2027-01-01公开分享，官网与MCP地址在帖子中给出；本次未连接MCP或测试数据持久化。\n借鉴：从聊天产物走向真实工具，关键补齐持久化、分享权限、导出和账号/匿名状态。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/",
+      "demo_url": "https://frui.co"
+    },
+    {
+      "title": "Lost Ella：Claude Code辅助制作的浏览器3D生存游戏",
+      "date": "2027-01-01",
+      "report_date": "2027-01-01",
+      "source": "Reddit · r/ClaudeAI · 发帖账号未在摘录中显示",
+      "category": "作品案例",
+      "note": "工具：Claude Code、Three.js；作者称用Blender脚本制作3D模型。\n完成度：浏览器3D生存游戏演示；玩家在坠机海滩搜寻行李、搭建篝火并度过第一夜。\n方法：作者决定游戏方向并反馈体验问题；Claude Code编写代码、生成模型脚本，作者从正面和侧面检查模型并比较多个版本。\n验证：作者于2027-01-01发布演示说明；摘录未显示可访问的游戏URL，未独立试玩。\n借鉴：AI生成3D资产必须多视角检查；游戏首屏应让玩家迅速理解目标、可操作物和生存反馈。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ytyxwt/claude_project_showcase_discussion_hub_updated_on/"
+    },
+    {
+      "title": "Google Gemini Helium：降低输出Token的高效模型",
+      "date": "2026-12-29",
+      "report_date": "2027-01-01",
+      "source": "Google官方博客 · Google AI Updates",
+      "category": "AI行业更新",
+      "note": "工具：Gemini Helium。\n能力：Google称其在内部评测中达到Gemini Hydrogen相当的顶级智能表现，同时输出Token减少40%以上；内部测试估计实时编码成本降低20%至30%。\n范围：模型发布与服务可用性以Google产品/API实际开放地区和账户为准；上述性能及成本为厂商数据。\n验证：Google于2026-12-29发布12月AI更新综述；未独立复测基准。\n借鉴：UI/UX团队可比较长任务的质量、延迟、Token消耗和返工率，不应只看单次生成效果。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    },
+    {
+      "title": "Nano Banana 3：更精确的对象级图像编辑",
+      "date": "2026-12-29",
+      "report_date": "2027-01-01",
+      "source": "Google官方博客 · Google AI Updates",
+      "category": "AI行业更新",
+      "note": "工具：Nano Banana 3。\n能力：Google在12月AI更新综述中称该模型提供更精确的图像编辑控制，尤其面向对象级修改。\n范围：实际入口、地区及账户权限依Google产品发布情况而定。\n验证：官方综述发布日期为2026-12-29；本条是对月度更新的归纳，未独立测试编辑一致性。\n借鉴：测试局部替换时，记录目标区域、非目标区域保持率、文字/材质一致性和多轮编辑漂移。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    },
+    {
+      "title": "Lyria 4：多轨与时间戳音乐创作能力",
+      "date": "2026-12-29",
+      "report_date": "2027-01-01",
+      "source": "Google官方博客 · Google AI Updates",
+      "category": "AI行业更新",
+      "note": "工具：Lyria 4。\n能力：Google将其描述为支持带时间戳的多轨工作室音乐共同创作。\n范围：具体产品入口、地区和账户开放条件需以Google官方产品页面为准。\n验证：Google于2026-12-29的AI更新综述提及；未独立生成或导出音轨。\n借鉴：视频与交互设计可关注分轨编辑、时间轴对齐、局部重生成和版权/来源标记。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    },
+    {
+      "title": "Gemini Live Duplex 1：实时音视频对话升级",
+      "date": "2026-12-29",
+      "report_date": "2027-01-01",
+      "source": "Google官方博客 · Google AI Updates",
+      "category": "AI行业更新",
+      "note": "工具：Gemini Live Duplex 1。\n能力：Google在12月AI综述中将其列为实时音视频对话更新，强调更自然的同步交互。\n范围：具体功能随Gemini Live支持的设备、地区和语言逐步开放。\n验证：官方综述于2026-12-29发布；未独立测试端到端音视频延迟。\n借鉴：设计实时多模态界面时，应明确摄像头/麦克风状态、识别中、打断、网络降级与隐私授权反馈。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    },
     {
       "title": "Priscila Santos：带真实工具调用与事实校验的AI作品集",
       "date": "未确认",
